@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T07:39:50.361Z",
+  "updatedAt": "2026-11-29T20:40:14.586Z",
   "source": "https://www.pathofexile.com/api/trade2/data/items",
   "result": [
     {
@@ -14559,16 +14559,16 @@
           }
         },
         {
-          "type": "Skinning Knife",
-          "text": "INCOMPLETE Skinning Knife",
+          "type": "Broadsword",
+          "text": "INCOMPLETE Broadsword",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Broadsword",
-          "text": "INCOMPLETE Broadsword",
+          "type": "Skinning Knife",
+          "text": "INCOMPLETE Skinning Knife",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
