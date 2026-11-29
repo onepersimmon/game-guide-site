@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T20:16:42.824Z",
+  "updatedAt": "2026-11-29T07:39:56.565Z",
   "source": {
     "name": "B 站公开搜索",
     "queries": [
@@ -88,5 +88,11 @@
       "source": "B 站公开搜索"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "platform": "bilibili",
+      "message": "412 Precondition Failed",
+      "at": "2026-11-29T07:39:56.565Z"
+    }
+  ]
 }
