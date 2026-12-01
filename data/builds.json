@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:39:37.119Z",
+  "updatedAt": "2026-12-01T02:30:53.100Z",
   "source": "poe.ninja",
   "leagueName": "Runes of Aldur",
   "builds": [
@@ -8,7 +8,7 @@
       "className": "Spirit Walker",
       "leagueName": "Runes of Aldur",
       "summary": "灵魂行者 在 Runes of Aldur 当前排行靠前，可点进 poe.ninja 查看具体技能、装备和天赋组合。",
-      "popularity": 24.3,
+      "popularity": 24.1,
       "trend": -1,
       "rank": 1,
       "image": "./assets/images/builds/spirit-walker.webp",
@@ -188,7 +188,7 @@
       "className": "Oracle",
       "leagueName": "Runes of Aldur",
       "summary": "神谕者 在 Runes of Aldur 当前排行靠前，可点进 poe.ninja 查看具体技能、装备和天赋组合。",
-      "popularity": 4.6,
+      "popularity": 4.7,
       "trend": 1,
       "rank": 6,
       "image": "./assets/images/builds/oracle.webp",
