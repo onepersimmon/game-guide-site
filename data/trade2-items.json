@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T02:30:53.462Z",
+  "updatedAt": "2026-12-02T02:58:07.807Z",
   "source": "https://www.pathofexile.com/api/trade2/data/items",
   "result": [
     {
@@ -14575,14 +14575,6 @@
           }
         },
         {
-          "type": "Light Halberd",
-          "text": "INCOMPLETE Light Halberd",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
           "type": "Executioner Greataxe",
           "text": "INCOMPLETE Executioner Greataxe",
           "name": "INCOMPLETE",
@@ -14617,6 +14609,14 @@
         {
           "type": "Bearded Axe",
           "text": "INCOMPLETE Bearded Axe",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Light Halberd",
+          "text": "INCOMPLETE Light Halberd",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
