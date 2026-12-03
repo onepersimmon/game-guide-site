@@ -1,11 +1,32 @@
 {
-  "updatedAt": "2026-12-02T02:58:11.276Z",
+  "updatedAt": "2026-12-03T07:45:48.027Z",
   "source": {
     "name": "Path of Exile 2 Official News",
     "url": "https://pathofexile2.com/internal-api/content/home",
     "pageUrl": "https://pathofexile2.com/news"
   },
   "items": [
+    {
+      "id": "path-of-exile-2-introducing-the-infiltrator",
+      "title": "Path of Exile 2: Introducing the Infiltrator",
+      "date": "2026-12-02T21:12:52+00:00",
+      "summary": "The Shadow is making his way into Path of Exile 2 with the 1.0 Full Release on December 11th! Like all the classes we introduce to the game, the Shadow will have two Ascendancy classes at launch. Let’s take a look at the Infiltrator!",
+      "href": "https://www.pathofexile.com/forum/view-thread/4022027",
+      "thumb": "https://web.poecdn.com/public/news/2026-12-03/InfiltratorTwitter.jpg",
+      "category": "Blue Post",
+      "localized": {
+        "zh": {
+          "title": "Path of Exile 2: Introducing the Infiltrator",
+          "summary": "The Shadow is making his way into Path of Exile 2 with the 1.0 Full Release on December 11th! Like all the classes we introduce to the game, the Shadow will have two Ascendancy classes at launch. Let’s take a look at the Infiltrator!",
+          "category": "GGG 蓝贴"
+        },
+        "en": {
+          "title": "Path of Exile 2: Introducing the Infiltrator",
+          "summary": "The Shadow is making his way into Path of Exile 2 with the 1.0 Full Release on December 11th! Like all the classes we introduce to the game, the Shadow will have two Ascendancy classes at launch. Let’s take a look at the Infiltrator!",
+          "category": "Blue Post"
+        }
+      }
+    },
     {
       "id": "path-of-exile-2-full-release-death-recap",
       "title": "Path of Exile 2 Full Release - Death Recap",
@@ -23,27 +44,6 @@
         "en": {
           "title": "Path of Exile 2 Full Release - Death Recap",
           "summary": "At Full Release, Path of Exile 2 will feature several long-anticipated quality-of-life improvements. One of them is the Death Recap!",
-          "category": "Blue Post"
-        }
-      }
-    },
-    {
-      "id": "path-of-exile-2-beginner-guide-video-competition",
-      "title": "Path of Exile 2 Beginner Guide Video Competition",
-      "date": "2026-11-26T20:34:47+00:00",
-      "summary": "With Path of Exile 2’s 1.0 Full Release approaching, a new wave of Exiles will soon be setting foot in Wraeclast! To help them prepare for the journey ahead, we’re launching the Path of Exile 2 Beginner Video Guide Competition!",
-      "href": "https://www.pathofexile.com/forum/view-thread/4020338",
-      "thumb": "https://web.poecdn.com/public/news/2026-11-27/HP_Twitter_EN.png",
-      "category": "Blue Post",
-      "localized": {
-        "zh": {
-          "title": "Path of Exile 2 Beginner Guide Video Competition",
-          "summary": "With Path of Exile 2’s 1.0 Full Release approaching, a new wave of Exiles will soon be setting foot in Wraeclast! To help them prepare for the journey ahead, we’re launching the Path of Exile 2 Beginner Video Guide Competition!",
-          "category": "GGG 蓝贴"
-        },
-        "en": {
-          "title": "Path of Exile 2 Beginner Guide Video Competition",
-          "summary": "With Path of Exile 2’s 1.0 Full Release approaching, a new wave of Exiles will soon be setting foot in Wraeclast! To help them prepare for the journey ahead, we’re launching the Path of Exile 2 Beginner Video Guide Competition!",
           "category": "Blue Post"
         }
       }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T02:58:07.807Z",
+  "updatedAt": "2026-12-03T07:45:44.968Z",
   "source": "https://www.pathofexile.com/api/trade2/data/items",
   "result": [
     {
@@ -14535,14 +14535,6 @@
           }
         },
         {
-          "type": "Simple Dagger",
-          "text": "INCOMPLETE Simple Dagger",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
           "type": "Splintered Flail",
           "text": "INCOMPLETE Splintered Flail",
           "name": "INCOMPLETE",
@@ -14591,14 +14583,6 @@
           }
         },
         {
-          "type": "Chain Flail",
-          "text": "INCOMPLETE Chain Flail",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
           "type": "Holy Flail",
           "text": "INCOMPLETE Holy Flail",
           "name": "INCOMPLETE",
@@ -14625,6 +14609,22 @@
         {
           "type": "Broad Greatsword",
           "text": "INCOMPLETE Broad Greatsword",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Simple Dagger",
+          "text": "INCOMPLETE Simple Dagger",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Chain Flail",
+          "text": "INCOMPLETE Chain Flail",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
