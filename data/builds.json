@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:45:44.472Z",
+  "updatedAt": "2026-12-04T08:01:15.156Z",
   "source": "poe.ninja",
   "leagueName": "Runes of Aldur",
   "builds": [
@@ -8,7 +8,7 @@
       "className": "Spirit Walker",
       "leagueName": "Runes of Aldur",
       "summary": "灵魂行者 在 Runes of Aldur 当前排行靠前，可点进 poe.ninja 查看具体技能、装备和天赋组合。",
-      "popularity": 23.5,
+      "popularity": 23.3,
       "trend": -1,
       "rank": 1,
       "image": "./assets/images/builds/spirit-walker.webp",
@@ -148,49 +148,13 @@
       "displayOrder": 4
     },
     {
-      "id": "runesofaldur-infernalist",
-      "className": "Infernalist",
-      "leagueName": "Runes of Aldur",
-      "summary": "驱炎使 在 Runes of Aldur 当前排行靠前，可点进 poe.ninja 查看具体技能、装备和天赋组合。",
-      "popularity": 4.7,
-      "trend": -1,
-      "rank": 5,
-      "image": "./assets/images/builds/infernalist.webp",
-      "tags": [
-        "热门职业",
-        "热度回落"
-      ],
-      "href": "https://poe.ninja/poe2/builds/runesofaldur?class=Infernalist",
-      "localized": {
-        "zh": {
-          "className": "驱炎使",
-          "leagueName": "Runes of Aldur",
-          "summary": "驱炎使 在 Runes of Aldur 当前排行靠前，可点进 poe.ninja 查看具体技能、装备和天赋组合。",
-          "tags": [
-            "热门职业",
-            "热度回落"
-          ]
-        },
-        "en": {
-          "className": "Infernalist",
-          "leagueName": "Runes of Aldur",
-          "summary": "A popular ascendancy in Runes of Aldur, kept locally for quick trend scanning.",
-          "tags": [
-            "Popular class",
-            "Falling"
-          ]
-        }
-      },
-      "displayOrder": 5
-    },
-    {
       "id": "runesofaldur-oracle",
       "className": "Oracle",
       "leagueName": "Runes of Aldur",
       "summary": "神谕者 在 Runes of Aldur 当前排行靠前，可点进 poe.ninja 查看具体技能、装备和天赋组合。",
       "popularity": 4.7,
       "trend": 1,
-      "rank": 6,
+      "rank": 5,
       "image": "./assets/images/builds/oracle.webp",
       "tags": [
         "热门职业",
@@ -217,6 +181,42 @@
           ]
         }
       },
+      "displayOrder": 5
+    },
+    {
+      "id": "runesofaldur-infernalist",
+      "className": "Infernalist",
+      "leagueName": "Runes of Aldur",
+      "summary": "驱炎使 在 Runes of Aldur 当前排行靠前，可点进 poe.ninja 查看具体技能、装备和天赋组合。",
+      "popularity": 4.7,
+      "trend": -1,
+      "rank": 6,
+      "image": "./assets/images/builds/infernalist.webp",
+      "tags": [
+        "热门职业",
+        "热度回落"
+      ],
+      "href": "https://poe.ninja/poe2/builds/runesofaldur?class=Infernalist",
+      "localized": {
+        "zh": {
+          "className": "驱炎使",
+          "leagueName": "Runes of Aldur",
+          "summary": "驱炎使 在 Runes of Aldur 当前排行靠前，可点进 poe.ninja 查看具体技能、装备和天赋组合。",
+          "tags": [
+            "热门职业",
+            "热度回落"
+          ]
+        },
+        "en": {
+          "className": "Infernalist",
+          "leagueName": "Runes of Aldur",
+          "summary": "A popular ascendancy in Runes of Aldur, kept locally for quick trend scanning.",
+          "tags": [
+            "Popular class",
+            "Falling"
+          ]
+        }
+      },
       "displayOrder": 6
     },
     {
@@ -225,12 +225,12 @@
       "leagueName": "Runes of Aldur",
       "summary": "瓦拉煞的门徒 在 Runes of Aldur 当前排行靠前，可点进 poe.ninja 查看具体技能、装备和天赋组合。",
       "popularity": 4.3,
-      "trend": -1,
+      "trend": 1,
       "rank": 7,
       "image": "./assets/images/builds/disciple-of-varashta.webp",
       "tags": [
         "热门职业",
-        "热度回落"
+        "热度上升"
       ],
       "href": "https://poe.ninja/poe2/builds/runesofaldur?class=Disciple%20of%20Varashta",
       "localized": {
@@ -240,7 +240,7 @@
           "summary": "瓦拉煞的门徒 在 Runes of Aldur 当前排行靠前，可点进 poe.ninja 查看具体技能、装备和天赋组合。",
           "tags": [
             "热门职业",
-            "热度回落"
+            "热度上升"
           ]
         },
         "en": {
@@ -249,7 +249,7 @@
           "summary": "A popular ascendancy in Runes of Aldur, kept locally for quick trend scanning.",
           "tags": [
             "Popular class",
-            "Falling"
+            "Rising"
           ]
         }
       },

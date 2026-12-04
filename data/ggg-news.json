@@ -1,11 +1,32 @@
 {
-  "updatedAt": "2026-12-03T07:45:48.027Z",
+  "updatedAt": "2026-12-04T08:01:19.157Z",
   "source": {
     "name": "Path of Exile 2 Official News",
     "url": "https://pathofexile2.com/internal-api/content/home",
     "pageUrl": "https://pathofexile2.com/news"
   },
   "items": [
+    {
+      "id": "path-of-exile-2-full-release-hotswapping-and-improvements-to-pause",
+      "title": "Path of Exile 2 Full Release - Hotswapping and Improvements to Pause",
+      "date": "2026-12-03T19:23:45+00:00",
+      "summary": "With the Full Release of Path of Exile 2, you can instantly switch between controller and mouse and keyboard, or the ability to interact with all interfaces while the game is paused. That's right, hotswapping and active pause are finally here!",
+      "href": "https://www.pathofexile.com/forum/view-thread/4022238",
+      "thumb": "https://web.poecdn.com/public/news/2026-12-01/ActivePauseTwitter.jpg",
+      "category": "Blue Post",
+      "localized": {
+        "zh": {
+          "title": "Path of Exile 2 Full Release - Hotswapping and Improvements to Pause",
+          "summary": "With the Full Release of Path of Exile 2, you can instantly switch between controller and mouse and keyboard, or the ability to interact with all interfaces while the game is paused. That's right, hotswapping and active pause are finally here!",
+          "category": "GGG 蓝贴"
+        },
+        "en": {
+          "title": "Path of Exile 2 Full Release - Hotswapping and Improvements to Pause",
+          "summary": "With the Full Release of Path of Exile 2, you can instantly switch between controller and mouse and keyboard, or the ability to interact with all interfaces while the game is paused. That's right, hotswapping and active pause are finally here!",
+          "category": "Blue Post"
+        }
+      }
+    },
     {
       "id": "path-of-exile-2-introducing-the-infiltrator",
       "title": "Path of Exile 2: Introducing the Infiltrator",
@@ -23,27 +44,6 @@
         "en": {
           "title": "Path of Exile 2: Introducing the Infiltrator",
           "summary": "The Shadow is making his way into Path of Exile 2 with the 1.0 Full Release on December 11th! Like all the classes we introduce to the game, the Shadow will have two Ascendancy classes at launch. Let’s take a look at the Infiltrator!",
-          "category": "Blue Post"
-        }
-      }
-    },
-    {
-      "id": "path-of-exile-2-full-release-death-recap",
-      "title": "Path of Exile 2 Full Release - Death Recap",
-      "date": "2026-12-01T01:27:38+00:00",
-      "summary": "At Full Release, Path of Exile 2 will feature several long-anticipated quality-of-life improvements. One of them is the Death Recap!",
-      "href": "https://www.pathofexile.com/forum/view-thread/4021629",
-      "thumb": "https://web.poecdn.com/public/news/2026-12-01/DeathRecapTwitter.jpg",
-      "category": "Blue Post",
-      "localized": {
-        "zh": {
-          "title": "Path of Exile 2 Full Release - Death Recap",
-          "summary": "At Full Release, Path of Exile 2 will feature several long-anticipated quality-of-life improvements. One of them is the Death Recap!",
-          "category": "GGG 蓝贴"
-        },
-        "en": {
-          "title": "Path of Exile 2 Full Release - Death Recap",
-          "summary": "At Full Release, Path of Exile 2 will feature several long-anticipated quality-of-life improvements. One of them is the Death Recap!",
           "category": "Blue Post"
         }
       }

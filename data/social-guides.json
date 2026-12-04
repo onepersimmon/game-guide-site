@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:45:50.461Z",
+  "updatedAt": "2026-12-04T08:01:20.975Z",
   "source": {
     "name": "B 站公开搜索",
     "queries": [
@@ -10,89 +10,83 @@
   },
   "items": [
     {
-      "id": "bilibili-BV1BH1ozWEBA",
+      "id": "bilibili-BV1eNkWzLEvt",
       "platform": "bilibili",
       "platformLabel": "B 站",
-      "title": "别再无效提升了！教你如何绕开大部队 开荒 ，对抗通膨！【 流放之路2 】",
-      "summary": "关注自动回复文档",
-      "author": "比利耶yeye",
-      "publishedAt": "2026-11-30T20:40:50.000Z",
-      "href": "https://www.bilibili.com/video/av117707320074042",
-      "cover": "https://i1.hdslb.com/bfs/archive/5dca229a6c07c6d2d77c94ec72a67cd45d1e3455.jpg",
+      "title": "【 流放之路 1/2】国际服功能补丁大更新实机：17个版本随你挑，游戏更新后现场合并十几秒变中文，词缀标绿标红、图标贴字，市集打中文直接搜，国服专版也能用",
+      "summary": "玩国际服的兄弟，功能补丁大更新了！这期流放1、流放2国际服实机演示全部效果，国服也有专版👇 【1 游戏更新不怕】普通汉化包照着老版本做，游戏一更新就对不上、只能干等；这套点应用时按你游戏现在的版本现场合并：流放1官方原版实测539个文件18.7秒全变中文，打完游戏语言自动设好，登进去就是中文。 【2 17个版本随你挑】卡片标题旁边的金色小牌点开就能换版本：流放2国际服5个（简体·准圆/简体·原字体/繁体·准圆/繁体·原字体/繁体·简显），流放1国际服4个（简体/简体·轻标注/繁体/繁体·简显），国服两代",
+      "author": "流放小鲨",
+      "publishedAt": "2026-12-04T05:37:05.000Z",
+      "href": "https://www.bilibili.com/video/av117726412544352",
+      "cover": "https://i1.hdslb.com/bfs/archive/9c84142c56e99272e10515dcb7812a7082f46634.jpg",
       "query": "流放之路2 开荒",
       "source": "B 站公开搜索"
     },
     {
-      "id": "bilibili-BV1Yt1RzrECJ",
+      "id": "bilibili-BV1sWkWzAE6c",
       "platform": "bilibili",
       "platformLabel": "B 站",
-      "title": "流放之路2 降临新武器匕首的全新技能增伤机制讲解三重变身",
-      "summary": "先祖战吼+混沌执政官+月食，新赛季这套增伤机制感觉会特别强势，并且其实有很多妙妙小机制可以保持荣耀值在一个很高的位置，这个是传统刺客和决斗者做不到的，所以还是得玩武圣，不过是黑得哈哈哈，大家新赛季加油鸭",
-      "author": "Ray鸽鸽鸽鸽",
-      "publishedAt": "2026-11-30T15:28:10.000Z",
-      "href": "https://www.bilibili.com/video/av117706078560252",
-      "cover": "https://i0.hdslb.com/bfs/archive/836f3cc29f88750bcf77c32b9a0643a33c58294a.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1Ef1RznEao",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "【 流放之路2 降临】谁玩国服谁享受双倍快乐！真ShuangBei！",
+      "title": "【 流放之路2 】1.0正式版武圣 开荒 +后期思路",
       "summary": "",
-      "author": "流放不死族",
-      "publishedAt": "2026-11-30T14:00:03.000Z",
-      "href": "https://www.bilibili.com/video/av117705743014222",
-      "cover": "https://i1.hdslb.com/bfs/archive/081803a2e9f8668544b1af594bd9b93937577c63.jpg",
+      "author": "少侠李狗蛋",
+      "publishedAt": "2026-12-04T04:46:03.000Z",
+      "href": "https://www.bilibili.com/video/av117726211218788",
+      "cover": "https://i1.hdslb.com/bfs/archive/9b33d844abfc716827c17fe28afdd0a12744d021.jpg",
       "query": "流放之路2 开荒",
       "source": "B 站公开搜索"
     },
     {
-      "id": "bilibili-BV1h319zeEGt",
+      "id": "bilibili-BV16UknzEEhy",
       "platform": "bilibili",
       "platformLabel": "B 站",
-      "title": "【 流放之路2 】我做了个纯净PoE2导航站！30个常用工具+攻略一站搞定（附10天宝藏网站日更预告）",
-      "summary": "把常用的攻略、资料、物价与工具入口放在一页，支持分类筛选、搜索、个人收藏和卡片大小切换。欢迎来试试，也欢迎留言推荐你常用的网站。",
-      "author": "墨客Mok3",
-      "publishedAt": "2026-11-30T11:20:14.000Z",
-      "href": "https://www.bilibili.com/video/av117705105545400",
-      "cover": "https://i0.hdslb.com/bfs/archive/151f78c27587320a9ace08030f8c39942ad3fe7e.jpg",
+      "title": "流放之路2 |1.0开服前你必须知道的 开荒 小技巧（第一弹）",
+      "summary": "如果觉得有用的话给主播一件三连吧，蟹蟹你",
+      "author": "骰子77",
+      "publishedAt": "2026-12-04T04:14:53.000Z",
+      "href": "https://www.bilibili.com/video/av117726093777192",
+      "cover": "https://i2.hdslb.com/bfs/archive/9c3a48f1fe189c9cbdf2d1b9ace301eabdf16bab.jpg",
       "query": "流放之路2 开荒",
       "source": "B 站公开搜索"
     },
     {
-      "id": "bilibili-BV1841DzdEdJ",
+      "id": "bilibili-BV1H1knzHECN",
       "platform": "bilibili",
       "platformLabel": "B 站",
-      "title": "流放之路2 灵魂行者猿神BD 开荒 练习第一章2",
+      "title": "流放2 剑系旋风斩非常诱人但小短腿容易致命， 开荒 阶段如何解决短板？全屏爆炸解君忧 流放之路 降临攻略资讯BD",
+      "summary": "主打各种刷子类游戏资讯攻略，选择大于努力点个关注少走弯路，关注有免费惊喜文档哦",
+      "author": "没墨的才子",
+      "publishedAt": "2026-12-04T04:08:26.000Z",
+      "href": "https://www.bilibili.com/video/av117726060355486",
+      "cover": "https://i1.hdslb.com/bfs/archive/c36d347fd04512bab8e3ce94b602a4767a8438d2.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV1Xgk2zgE6i",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "【 流放之路2 】备战1.0赛季锐眼冰射 开荒",
       "summary": "",
-      "author": "魔人海盗D",
-      "publishedAt": "2026-11-30T08:42:18.000Z",
-      "href": "https://www.bilibili.com/video/av117704484722120",
-      "cover": "https://i2.hdslb.com/bfs/archive/c4064658c94b99654113346ea43fc29ef471da64.jpg",
+      "author": "阿见aj",
+      "publishedAt": "2026-12-04T00:50:00.000Z",
+      "href": "https://www.bilibili.com/video/av117724801929582",
+      "cover": "https://i2.hdslb.com/bfs/archive/07ece69e724cc89dfa6c8e00dd42a82b6515e0e7.jpg",
       "query": "流放之路2 开荒",
       "source": "B 站公开搜索"
     },
     {
-      "id": "bilibili-BV1841DzdEsS",
+      "id": "bilibili-BV11nk2zYEf6",
       "platform": "bilibili",
       "platformLabel": "B 站",
-      "title": "流放之路2 灵魂行者猿神BD 开荒 练习第一章3",
-      "summary": "",
-      "author": "魔人海盗D",
-      "publishedAt": "2026-11-30T08:41:59.000Z",
-      "href": "https://www.bilibili.com/video/av117704484724415",
-      "cover": "https://i1.hdslb.com/bfs/archive/617583375c93fcc366f76e48f3d33c1f047ca344.jpg",
+      "title": "[双语]PoE2暗影试玩：集束陷阱强得离谱， 开荒 首选陷阱流？ 3ZkSOgvr2bs",
+      "summary": "原视频：GGG Let Me Play Shadow in PoE 2 - And I Loved It 原作者：Palsteron 发布日期：2026-11-27 视频链接：https://www.youtube.com/watch?v=3ZkSOgvr2bs 简介：GGG慕尼黑试玩会实机体验，暗影陷阱师手感惊艳，作者直言1.0开荒大概率锁定该职业。陷阱作为武器类型，响应速度远超一代，且支持吸血机制，操作流畅度堪比手雷但更灵敏。实测两套Build：毒陷阱+火焰陷阱组合看似尴尬实则爆发极高，双键操作丝滑",
+      "author": "环球游戏摸鱼社",
+      "publishedAt": "2026-12-03T23:43:32.000Z",
+      "href": "https://www.bilibili.com/video/av117725020031802",
+      "cover": "https://i2.hdslb.com/bfs/archive/47c384726e3910a22276c476314f0d85e5f32a0d.jpg",
       "query": "流放之路2 开荒",
       "source": "B 站公开搜索"
     }
   ],
-  "errors": [
-    {
-      "platform": "bilibili",
-      "message": "412 Precondition Failed",
-      "at": "2026-12-03T07:45:50.461Z"
-    }
-  ]
+  "errors": []
 }
