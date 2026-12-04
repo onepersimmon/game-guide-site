@@ -1,11 +1,32 @@
 {
-  "updatedAt": "2026-12-04T08:01:19.157Z",
+  "updatedAt": "2026-12-04T20:58:08.734Z",
   "source": {
     "name": "Path of Exile 2 Official News",
     "url": "https://pathofexile2.com/internal-api/content/home",
     "pageUrl": "https://pathofexile2.com/news"
   },
   "items": [
+    {
+      "id": "path-of-exile-2-dual-account-support-for-couch-co-op",
+      "title": "Path of Exile 2 - Dual-Account Support for Couch Co-op",
+      "date": "2026-12-04T20:00:00+00:00",
+      "summary": "Great news for our console players! With the Full Release, Path of Exile 2 will introduce support for a second account in couch co-op! Check out this feature in today’s news.",
+      "href": "https://www.pathofexile.com/forum/view-thread/4022314",
+      "thumb": "https://web.poecdn.com/public/news/2026-12-05/CouchCoopTwitter.jpg",
+      "category": "Blue Post",
+      "localized": {
+        "zh": {
+          "title": "Path of Exile 2 - Dual-Account Support for Couch Co-op",
+          "summary": "Great news for our console players! With the Full Release, Path of Exile 2 will introduce support for a second account in couch co-op! Check out this feature in today’s news.",
+          "category": "GGG 蓝贴"
+        },
+        "en": {
+          "title": "Path of Exile 2 - Dual-Account Support for Couch Co-op",
+          "summary": "Great news for our console players! With the Full Release, Path of Exile 2 will introduce support for a second account in couch co-op! Check out this feature in today’s news.",
+          "category": "Blue Post"
+        }
+      }
+    },
     {
       "id": "path-of-exile-2-full-release-hotswapping-and-improvements-to-pause",
       "title": "Path of Exile 2 Full Release - Hotswapping and Improvements to Pause",
@@ -23,27 +44,6 @@
         "en": {
           "title": "Path of Exile 2 Full Release - Hotswapping and Improvements to Pause",
           "summary": "With the Full Release of Path of Exile 2, you can instantly switch between controller and mouse and keyboard, or the ability to interact with all interfaces while the game is paused. That's right, hotswapping and active pause are finally here!",
-          "category": "Blue Post"
-        }
-      }
-    },
-    {
-      "id": "path-of-exile-2-introducing-the-infiltrator",
-      "title": "Path of Exile 2: Introducing the Infiltrator",
-      "date": "2026-12-02T21:12:52+00:00",
-      "summary": "The Shadow is making his way into Path of Exile 2 with the 1.0 Full Release on December 11th! Like all the classes we introduce to the game, the Shadow will have two Ascendancy classes at launch. Let’s take a look at the Infiltrator!",
-      "href": "https://www.pathofexile.com/forum/view-thread/4022027",
-      "thumb": "https://web.poecdn.com/public/news/2026-12-03/InfiltratorTwitter.jpg",
-      "category": "Blue Post",
-      "localized": {
-        "zh": {
-          "title": "Path of Exile 2: Introducing the Infiltrator",
-          "summary": "The Shadow is making his way into Path of Exile 2 with the 1.0 Full Release on December 11th! Like all the classes we introduce to the game, the Shadow will have two Ascendancy classes at launch. Let’s take a look at the Infiltrator!",
-          "category": "GGG 蓝贴"
-        },
-        "en": {
-          "title": "Path of Exile 2: Introducing the Infiltrator",
-          "summary": "The Shadow is making his way into Path of Exile 2 with the 1.0 Full Release on December 11th! Like all the classes we introduce to the game, the Shadow will have two Ascendancy classes at launch. Let’s take a look at the Infiltrator!",
           "category": "Blue Post"
         }
       }
