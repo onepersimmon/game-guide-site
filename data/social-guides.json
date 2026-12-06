@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:46:43.498Z",
+  "updatedAt": "2026-12-06T20:41:25.494Z",
   "source": {
     "name": "B 站公开搜索",
     "queries": [
@@ -10,89 +10,83 @@
   },
   "items": [
     {
-      "id": "bilibili-BV1b4CPzpEWa",
+      "id": "bilibili-BV1XRC3zjEYs",
       "platform": "bilibili",
       "platformLabel": "B 站",
-      "title": "【 流放2 】Jungroan - PoE2陷阱 开荒 ：没升华也强得离谱",
-      "summary": "https://www.youtube.com/watch?v=kejQ4LlZ23U Ventrua 的暗影点评：https://youtu.be/etuJemFR-oo?si=RDQLANndp0zcAdBb 时间戳： 0:00 总体想法与总结 2:17 空陷阱清图？ 2:47 我的配置说明 5:28 点评其他陷阱宝石 8:20 其他匕首宝石",
+      "title": "【 流放2 】ronarray - 决斗者旋风斩 开荒 ：1.0 剑系联盟起手",
+      "summary": "https://www.youtube.com/watch?v=8dGMXubPfAo 流放之路2 —— 给 1.0「征服者」新职业决斗者的剑系旋风斩开荒构筑指南。 ⚡图文攻略：https://mobalytics.gg/poe-2/profile/ronarray（即将上线） 旋风决斗者看起来是 PoE2 里非常强的开荒选择，速度快、硬度也够；剑系协同极多，尤其「姿态」技能表现亮眼。练级期会用 Swordcutter 这个超强技能碾压首领；旋风斩和地面效果也有大量联动。升华在 Knight / Ma",
       "author": "Sen妖桉",
-      "publishedAt": "2026-12-05T18:54:57.000Z",
-      "href": "https://www.bilibili.com/video/av117735203801742",
-      "cover": "https://i0.hdslb.com/bfs/archive/0208c833c303f79278ee9359f7505b18e6b7c29e.jpg",
+      "publishedAt": "2026-12-06T19:38:29.000Z",
+      "href": "https://www.bilibili.com/video/av117741042277743",
+      "cover": "https://i2.hdslb.com/bfs/archive/b4a764206d2dda7c809c7a80386f0fa7f21cd8d6.jpg",
       "query": "流放之路2 开荒",
       "source": "B 站公开搜索"
     },
     {
-      "id": "bilibili-BV19ECPzZE4W",
+      "id": "bilibili-BV11gCGzKErb",
       "platform": "bilibili",
       "platformLabel": "B 站",
-      "title": "流放之路2 ：1.0版本 开荒 推荐，GGG亲儿子锐眼的幻影流，适合新手无操作简单无脑解救手感。",
-      "summary": "新手文档还在制作中，主要是为了等PN发布后修改才能发布。请大家多支持，给个赞！",
-      "author": "威尔-Willwil",
-      "publishedAt": "2026-12-05T18:25:04.000Z",
-      "href": "https://www.bilibili.com/video/av117735086432240",
-      "cover": "https://i1.hdslb.com/bfs/archive/f2bc98845f484c109166c68e3f9a7f196d7354ea.jpg",
+      "title": "【 流放2 】Lowepe - PoE2新手 开荒 全指南：从建号到交易一次讲清",
+      "summary": "https://www.youtube.com/watch?v=MEA6hbc-MHI 你想开始玩流放之路2，却被庞大的天赋树、海量装备和无数攻略劝退？那你来对地方了！这期 PoE2 新手指南会和你一起创建第一个角色，并在游戏里直接讲清最重要的基础。 该玩哪个赛季？怎么在天赋树里找到对的点？怎样判断一件装备好不好？到底需不需要构筑攻略？我会告诉你开局该注意什么、技能与辅助宝石怎么运作，以及怎样用简单的方法提升装备。 你不必在创建第一个角色之前就搞懂流放之路2的一切，很多东西玩着玩着自然就明白了。祝你",
+      "author": "Sen妖桉",
+      "publishedAt": "2026-12-06T18:05:35.000Z",
+      "href": "https://www.bilibili.com/video/av117740673177911",
+      "cover": "https://i2.hdslb.com/bfs/archive/6eebe33a8b8a9113a2b10828d30b9ea6a966a174.jpg",
       "query": "流放之路2 开荒",
       "source": "B 站公开搜索"
     },
     {
-      "id": "bilibili-BV1bWCwz2E6s",
+      "id": "bilibili-BV14yCgzNE7F",
       "platform": "bilibili",
       "platformLabel": "B 站",
-      "title": "流放之路2 暗影 开荒 第一章演示试玩讲解",
+      "title": "流放之路2 降临 1.0｜大型升级攻略第2期：60到90级怎么冲级？如何第一天稳上T15？",
+      "summary": "00:00 1到60不卡关与进异界痛点 00:39 前8小时终章自产六词缀装 01:15 多里亚尼白图9合1防断图 02:11 异界路线按BD强弱二选一 03:02 同频战友与公会共享跳阶段 03:18 开服速查清单与下期预告 【国服1.0商店扫货正则】 法术：&quot;移动速度提高|法术技能等级|法术伤害提高|施法速度提高|元素抗性&quot; 攻击：&quot;移动速度提高|物理伤害提高|附加.*伤害|攻击速度提高|近战技能|投射物技能&quot;",
+      "author": "叛逃的黑武僧",
+      "publishedAt": "2026-12-06T14:50:00.000Z",
+      "href": "https://www.bilibili.com/video/av117739733647713",
+      "cover": "https://i2.hdslb.com/bfs/archive/b45d64b30cd656a48a86e22c686bc0b29acb1304.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV1ixCgz7Ebt",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "[双语]每击多打90%伤害！ 流放之路2 暗影永驻蚀 开荒 构筑，Boss几秒炸穿 1oL7Y4dKMG8",
+      "summary": "原视频：Perma Eclipse SHADOW Is Looking INSANE! My League Start Plans | Path of Exile 2 1.0 原作者：SiahZ 发布日期：2026-12-05 视频链接：https://www.youtube.com/watch?v=1oL7Y4dKMG8 简介：黑暗堆满30层后从潜行打出伏击，每次命中直接多90%伤害——这就是1.0赛季开荒暗影刺客永驻蚀构筑的核心爆发逻辑。这套打法靠残酷交易精魂宝石在暴击时大量积攒黑暗，配合匕首全游最",
+      "author": "声译看世界",
+      "publishedAt": "2026-12-06T13:50:28.000Z",
+      "href": "https://www.bilibili.com/video/av117739666545036",
+      "cover": "https://i2.hdslb.com/bfs/archive/5b04df4815b236cfbca82ee5b3071b8ae4b6e67b.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV17NC3zDE4Q",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "【 流放之路2 】备战1.0 武圣盾墙 开荒 讲解",
       "summary": "",
-      "author": "下雨不上班-",
-      "publishedAt": "2026-12-05T15:44:55.000Z",
-      "href": "https://www.bilibili.com/video/av117734398500301",
-      "cover": "https://i2.hdslb.com/bfs/archive/49e9ba0070a5dcef0e9451cc2d59a9d7e3fd2f3d.jpg",
+      "author": "少侠李狗蛋",
+      "publishedAt": "2026-12-06T12:55:44.000Z",
+      "href": "https://www.bilibili.com/video/av117739431661833",
+      "cover": "https://i0.hdslb.com/bfs/archive/ed8a1942f975ce2e582bc49c97ef38933ecab6df.jpg",
       "query": "流放之路2 开荒",
       "source": "B 站公开搜索"
     },
     {
-      "id": "bilibili-BV1e3CwzRE1Y",
+      "id": "bilibili-BV1tqCMzwE9u",
       "platform": "bilibili",
       "platformLabel": "B 站",
-      "title": "[双语] 流放之路2 暗影匕首实测5小时：为什么大多数人玩不爽？蚀到底多超模 UgeXvTm3Tlg",
-      "summary": "原视频：Shade Daggers Feel AMAZING! My Shadow Experience in LA | Path of Exile 2 1.0 原作者：MisoxShiru 发布日期：2026-12-04 视频链接：https://www.youtube.com/watch?v=UgeXvTm3Tlg 简介：在GGG洛杉矶活动连玩5小时暗影匕首后，结论是：这套玩法很强但上手门槛不低，大多数人玩不爽的核心原因是没搞懂潜行机制。作者给出的玩法排序：陷阱最强 &gt; 剑单体最猛 &gt; 暗影匕首 &gt;",
-      "author": "海外游戏汇",
-      "publishedAt": "2026-12-05T14:59:36.000Z",
-      "href": "https://www.bilibili.com/video/av117734264276143",
-      "cover": "https://i2.hdslb.com/bfs/archive/b9a065162bda534ca838a02488dec3542774a818.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1HzCwziEqK",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "【 流放之路2 】亚马逊冰射！锐眼大哥不要的路边命中我们来接！",
-      "summary": "异界方面我还不是很熟悉，之前自己开过一次异界，效果很差，太吃打造了。 异界版本一键射不死小怪基本就推不动图了，打BOSS到是很流畅，也希望有冰射相关的大佬能给点提升思路。 因为时间太紧迫，GGG卡着PN不肯放。 所以这次的异界开荒熟练度会很低，甚至于可能翻车推不动图，视频演示仅供参考。",
-      "author": "u1爱",
-      "publishedAt": "2026-12-05T14:01:16.000Z",
-      "href": "https://www.bilibili.com/video/av117734029401697",
-      "cover": "https://i1.hdslb.com/bfs/archive/fe511a3a09ef8219ed9622cb3ff7543d3a5b29a5.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1VdCwzREBB",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "暗影 开荒 太简单！选好技能组合是关键！ 流放之路2 降临",
-      "summary": "",
-      "author": "请大笑",
-      "publishedAt": "2026-12-05T13:57:31.000Z",
-      "href": "https://www.bilibili.com/video/av117734046178584",
-      "cover": "https://i0.hdslb.com/bfs/archive/b16b556d3d29213a0e7d2a978118e9707f8e07da.jpg",
+      "title": "【 流放之路2 S 1.0】小泉泉 女巫召唤 开荒 在线文档",
+      "summary": "三连加关注系统自动发送在线文档 老粉，取消关注再关注，系统自动发送 也可以私信UP，UP手动发。 谢谢支持，大家游戏愉快！",
+      "author": "爱玩游戏的小泉泉",
+      "publishedAt": "2026-12-06T10:53:01.000Z",
+      "href": "https://www.bilibili.com/video/av117738978673014",
+      "cover": "https://i1.hdslb.com/bfs/archive/a44122e210533d1e0055d7aa4669b012aabb59b8.jpg",
       "query": "流放之路2 开荒",
       "source": "B 站公开搜索"
     }
   ],
-  "errors": [
-    {
-      "platform": "bilibili",
-      "message": "412 Precondition Failed",
-      "at": "2026-12-06T07:46:43.498Z"
-    }
-  ]
+  "errors": []
 }
