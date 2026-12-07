@@ -1,53 +1,11 @@
 {
-  "updatedAt": "2026-12-06T20:41:24.470Z",
+  "updatedAt": "2026-12-07T08:30:41.802Z",
   "source": {
     "name": "Path of Exile 2 Official News",
     "url": "https://pathofexile2.com/internal-api/content/home",
     "pageUrl": "https://pathofexile2.com/news"
   },
   "items": [
-    {
-      "id": "path-of-exile-2-mac-client-coming-with-the-full-release",
-      "title": "Path of Exile 2: Mac Client Coming with the Full Release",
-      "date": "2026-12-05T20:00:00+00:00",
-      "summary": "For those of you who've been eagerly awaiting the opportunity to play Path of Exile 2 on Mac, we're excited to announce that our Mac client will be launching alongside the Full Release on December 11th PST!",
-      "href": "https://www.pathofexile.com/forum/view-thread/4022317",
-      "thumb": "https://web.poecdn.com/public/news/2026-12-06/MacClientTwitter.jpg",
-      "category": "Blue Post",
-      "localized": {
-        "zh": {
-          "title": "Path of Exile 2: Mac Client Coming with the Full Release",
-          "summary": "For those of you who've been eagerly awaiting the opportunity to play Path of Exile 2 on Mac, we're excited to announce that our Mac client will be launching alongside the Full Release on December 11th PST!",
-          "category": "GGG 蓝贴"
-        },
-        "en": {
-          "title": "Path of Exile 2: Mac Client Coming with the Full Release",
-          "summary": "For those of you who've been eagerly awaiting the opportunity to play Path of Exile 2 on Mac, we're excited to announce that our Mac client will be launching alongside the Full Release on December 11th PST!",
-          "category": "Blue Post"
-        }
-      }
-    },
-    {
-      "id": "path-of-exile-2-dual-account-support-for-couch-co-op",
-      "title": "Path of Exile 2 - Dual-Account Support for Couch Co-op",
-      "date": "2026-12-04T20:00:00+00:00",
-      "summary": "Great news for our console players! With the Full Release, Path of Exile 2 will introduce support for a second account in couch co-op! Check out this feature in today’s news.",
-      "href": "https://www.pathofexile.com/forum/view-thread/4022314",
-      "thumb": "https://web.poecdn.com/public/news/2026-12-05/CouchCoopTwitter.jpg",
-      "category": "Blue Post",
-      "localized": {
-        "zh": {
-          "title": "Path of Exile 2 - Dual-Account Support for Couch Co-op",
-          "summary": "Great news for our console players! With the Full Release, Path of Exile 2 will introduce support for a second account in couch co-op! Check out this feature in today’s news.",
-          "category": "GGG 蓝贴"
-        },
-        "en": {
-          "title": "Path of Exile 2 - Dual-Account Support for Couch Co-op",
-          "summary": "Great news for our console players! With the Full Release, Path of Exile 2 will introduce support for a second account in couch co-op! Check out this feature in today’s news.",
-          "category": "Blue Post"
-        }
-      }
-    },
     {
       "id": "path-of-exile-2-full-release-registration-sign-up-and-unlock-exclusive-rewards",
       "title": "Path of Exile 2 Full Release Registration - Sign Up and Unlock Exclusive Rewards",
