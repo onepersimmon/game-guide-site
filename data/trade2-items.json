@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:15:52.862Z",
+  "updatedAt": "2026-12-08T18:43:56.119Z",
   "source": "https://www.pathofexile.com/api/trade2/data/items",
   "result": [
     {
@@ -14166,16 +14166,16 @@
           }
         },
         {
-          "type": "Runeforged Wooden Club",
-          "text": "Brynhand's Mark Runeforged Wooden Club",
+          "type": "Runemastered Wooden Club",
+          "text": "Brynhand's Mark Runemastered Wooden Club",
           "name": "Brynhand's Mark",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runemastered Wooden Club",
-          "text": "Brynhand's Mark Runemastered Wooden Club",
+          "type": "Runeforged Wooden Club",
+          "text": "Brynhand's Mark Runeforged Wooden Club",
           "name": "Brynhand's Mark",
           "flags": {
             "unique": true
@@ -14511,22 +14511,6 @@
           }
         },
         {
-          "type": "Chain Flail",
-          "text": "INCOMPLETE Chain Flail",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Rippled Greatsword",
-          "text": "INCOMPLETE Rippled Greatsword",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
           "type": "Crone Knife",
           "text": "INCOMPLETE Crone Knife",
           "name": "INCOMPLETE",
@@ -14535,8 +14519,8 @@
           }
         },
         {
-          "type": "Splintered Flail",
-          "text": "INCOMPLETE Splintered Flail",
+          "type": "Chain Flail",
+          "text": "INCOMPLETE Chain Flail",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -14551,16 +14535,24 @@
           }
         },
         {
-          "type": "Charred Shortsword",
-          "text": "INCOMPLETE Charred Shortsword",
+          "type": "Hook Axe",
+          "text": "INCOMPLETE Hook Axe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Hook Axe",
-          "text": "INCOMPLETE Hook Axe",
+          "type": "Rippled Greatsword",
+          "text": "INCOMPLETE Rippled Greatsword",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Charred Shortsword",
+          "text": "INCOMPLETE Charred Shortsword",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -14583,8 +14575,8 @@
           }
         },
         {
-          "type": "Broadsword",
-          "text": "INCOMPLETE Broadsword",
+          "type": "Bearded Axe",
+          "text": "INCOMPLETE Bearded Axe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -14593,6 +14585,14 @@
         {
           "type": "Simple Dagger",
           "text": "INCOMPLETE Simple Dagger",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Broadsword",
+          "text": "INCOMPLETE Broadsword",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -14631,16 +14631,16 @@
           }
         },
         {
-          "type": "Bearded Axe",
-          "text": "INCOMPLETE Bearded Axe",
+          "type": "Arched Greataxe",
+          "text": "INCOMPLETE Arched Greataxe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Arched Greataxe",
-          "text": "INCOMPLETE Arched Greataxe",
+          "type": "Splintered Flail",
+          "text": "INCOMPLETE Splintered Flail",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -14936,16 +14936,16 @@
           }
         },
         {
-          "type": "Runemastered Tense Crossbow",
-          "text": "Rampart Raptor Runemastered Tense Crossbow",
+          "type": "Runeforged Tense Crossbow",
+          "text": "Rampart Raptor Runeforged Tense Crossbow",
           "name": "Rampart Raptor",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runeforged Tense Crossbow",
-          "text": "Rampart Raptor Runeforged Tense Crossbow",
+          "type": "Runemastered Tense Crossbow",
+          "text": "Rampart Raptor Runemastered Tense Crossbow",
           "name": "Rampart Raptor",
           "flags": {
             "unique": true
@@ -14968,16 +14968,16 @@
           }
         },
         {
-          "type": "Runic Fork",
-          "text": "Runeseeker's Call Runic Fork",
+          "type": "Runemastered Runic Fork",
+          "text": "Runeseeker's Call Runemastered Runic Fork",
           "name": "Runeseeker's Call",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runemastered Runic Fork",
-          "text": "Runeseeker's Call Runemastered Runic Fork",
+          "type": "Runic Fork",
+          "text": "Runeseeker's Call Runic Fork",
           "name": "Runeseeker's Call",
           "flags": {
             "unique": true
