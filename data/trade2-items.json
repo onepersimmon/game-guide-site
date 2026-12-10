@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T03:18:09.698Z",
+  "updatedAt": "2026-12-10T23:03:16.563Z",
   "source": "https://www.pathofexile.com/api/trade2/data/items",
   "result": [
     {
@@ -14286,16 +14286,16 @@
           }
         },
         {
-          "type": "Runeforged Dyad Crossbow",
-          "text": "Double Vision Runeforged Dyad Crossbow",
+          "type": "Runemastered Dyad Crossbow",
+          "text": "Double Vision Runemastered Dyad Crossbow",
           "name": "Double Vision",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runemastered Dyad Crossbow",
-          "text": "Double Vision Runemastered Dyad Crossbow",
+          "type": "Runeforged Dyad Crossbow",
+          "text": "Double Vision Runeforged Dyad Crossbow",
           "name": "Double Vision",
           "flags": {
             "unique": true
@@ -14487,8 +14487,8 @@
           }
         },
         {
-          "type": "Skinning Knife",
-          "text": "INCOMPLETE Skinning Knife",
+          "type": "Crone Knife",
+          "text": "INCOMPLETE Crone Knife",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -14503,8 +14503,16 @@
           }
         },
         {
-          "type": "Crone Knife",
-          "text": "INCOMPLETE Crone Knife",
+          "type": "Skinning Knife",
+          "text": "INCOMPLETE Skinning Knife",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Dull Hatchet",
+          "text": "INCOMPLETE Dull Hatchet",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -14535,24 +14543,8 @@
           }
         },
         {
-          "type": "Dull Hatchet",
-          "text": "INCOMPLETE Dull Hatchet",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
           "type": "Hook Axe",
           "text": "INCOMPLETE Hook Axe",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Rippled Greatsword",
-          "text": "INCOMPLETE Rippled Greatsword",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -14567,16 +14559,8 @@
           }
         },
         {
-          "type": "Iron Greatsword",
-          "text": "INCOMPLETE Iron Greatsword",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Bearded Axe",
-          "text": "INCOMPLETE Bearded Axe",
+          "type": "Rippled Greatsword",
+          "text": "INCOMPLETE Rippled Greatsword",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -14591,6 +14575,22 @@
           }
         },
         {
+          "type": "Broadsword",
+          "text": "INCOMPLETE Broadsword",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Iron Greatsword",
+          "text": "INCOMPLETE Iron Greatsword",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Splintered Flail",
           "text": "INCOMPLETE Splintered Flail",
           "name": "INCOMPLETE",
@@ -14599,8 +14599,16 @@
           }
         },
         {
-          "type": "Broadsword",
-          "text": "INCOMPLETE Broadsword",
+          "type": "Bearded Axe",
+          "text": "INCOMPLETE Bearded Axe",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Arched Greataxe",
+          "text": "INCOMPLETE Arched Greataxe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -14633,14 +14641,6 @@
         {
           "type": "Executioner Greataxe",
           "text": "INCOMPLETE Executioner Greataxe",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Arched Greataxe",
-          "text": "INCOMPLETE Arched Greataxe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
