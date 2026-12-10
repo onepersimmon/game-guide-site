@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:39:29.545Z",
+  "updatedAt": "2026-12-10T03:18:09.698Z",
   "source": "https://www.pathofexile.com/api/trade2/data/items",
   "result": [
     {
@@ -14166,16 +14166,16 @@
           }
         },
         {
-          "type": "Runemastered Wooden Club",
-          "text": "Brynhand's Mark Runemastered Wooden Club",
+          "type": "Runeforged Wooden Club",
+          "text": "Brynhand's Mark Runeforged Wooden Club",
           "name": "Brynhand's Mark",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runeforged Wooden Club",
-          "text": "Brynhand's Mark Runeforged Wooden Club",
+          "type": "Runemastered Wooden Club",
+          "text": "Brynhand's Mark Runemastered Wooden Club",
           "name": "Brynhand's Mark",
           "flags": {
             "unique": true
@@ -14503,6 +14503,14 @@
           }
         },
         {
+          "type": "Crone Knife",
+          "text": "INCOMPLETE Crone Knife",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Light Halberd",
           "text": "INCOMPLETE Light Halberd",
           "name": "INCOMPLETE",
@@ -14513,14 +14521,6 @@
         {
           "type": "Broad Greatsword",
           "text": "INCOMPLETE Broad Greatsword",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Crone Knife",
-          "text": "INCOMPLETE Crone Knife",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -14936,16 +14936,16 @@
           }
         },
         {
-          "type": "Runeforged Tense Crossbow",
-          "text": "Rampart Raptor Runeforged Tense Crossbow",
+          "type": "Runemastered Tense Crossbow",
+          "text": "Rampart Raptor Runemastered Tense Crossbow",
           "name": "Rampart Raptor",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runemastered Tense Crossbow",
-          "text": "Rampart Raptor Runemastered Tense Crossbow",
+          "type": "Runeforged Tense Crossbow",
+          "text": "Rampart Raptor Runeforged Tense Crossbow",
           "name": "Rampart Raptor",
           "flags": {
             "unique": true
