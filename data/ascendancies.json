@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T23:03:15.626Z",
+  "updatedAt": "2026-12-11T15:20:57.169Z",
   "source": {
     "name": "流亡2编年史 / PoE2DB",
     "url": "https://poe2db.tw/cn/Ascendancy_class"
@@ -43,12 +43,12 @@
             },
             {
               "name": "聚风",
-              "effect": "使用技能时获得提速尾流 / 被击中时失去所有提速尾流",
+              "effect": "使用技能时获得提速尾流",
               "sourceUrl": "https://poe2db.tw/cn/Gathering_Winds",
               "localized": {
                 "en": {
                   "name": "Gathering Winds",
-                  "effect": "Gain Tailwind on Skill use / Lose all Tailwind when Hit"
+                  "effect": "Gain Tailwind on Skill use"
                 }
               }
             },
@@ -79,12 +79,12 @@
           "notables": [
             {
               "name": "奔波袭击",
-              "effect": "奔跑时无法被重度晕眩 / 移动时使用技能的移动速度惩罚总降 30%",
+              "effect": "奔跑时无法被重度晕眩 / 移动时使用技能的移动速度惩罚总降 40%",
               "sourceUrl": "https://poe2db.tw/cn/Running_Assault",
               "localized": {
                 "en": {
                   "name": "Running Assault",
-                  "effect": "Cannot be Heavy Stunned while Sprinting / 30% less Movement Speed Penalty from using Skills while moving"
+                  "effect": "Cannot be Heavy Stunned while Sprinting / 40% less Movement Speed Penalty from using Skills while moving"
                 }
               }
             },
@@ -112,12 +112,12 @@
             },
             {
               "name": "可持续操作",
-              "effect": "50% 的闪避值也会提供元素伤害减免",
+              "effect": "60% 的闪避值也会提供元素伤害减免",
               "sourceUrl": "https://poe2db.tw/cn/Sustainable_Practices",
               "localized": {
                 "en": {
                   "name": "Sustainable Practices",
-                  "effect": "50% of Evasion Rating also grants Elemental Damage reduction"
+                  "effect": "60% of Evasion Rating also grants Elemental Damage reduction"
                 }
               }
             }
@@ -173,12 +173,12 @@
             },
             {
               "name": "掠食本能",
-              "effect": "对稀有和传奇敌人揭示弱点 / 对弱点暴露的敌人伤害总增 50%",
+              "effect": "对稀有和传奇敌人揭露弱点 / 对弱点暴露的敌人伤害总增 25%",
               "sourceUrl": "https://poe2db.tw/cn/Predatory_Instinct",
               "localized": {
                 "en": {
                   "name": "Predatory Instinct",
-                  "effect": "Reveal Weaknesses against Rare and Unique enemies / 50% more damage against enemies with an Open Weakness"
+                  "effect": "Reveal Weaknesses against Rare and Unique enemies / 25% more damage against enemies with an Open Weakness"
                 }
               }
             },
@@ -221,10 +221,10 @@
             {
               "name": "莫丽根的指引",
               "effect": "雄鹿践踏结束时，获得 1 个活性鬼灵 / 雄鹿每跃击一次，造成的伤害总增 20%",
-              "sourceUrl": "https://poe2db.tw/cn/The_M%C3%B3rrigans_Guidance",
+              "sourceUrl": "https://poe2db.tw/cn/The_Cathas_Guidance",
               "localized": {
                 "en": {
-                  "name": "The Mórrigan's Guidance",
+                  "name": "The Catha's Guidance",
                   "effect": "Gain 1 Vivid Wisps when Vivid Stampede ends / Stags deal 20% more damage per leap"
                 }
               }
@@ -243,10 +243,10 @@
             {
               "name": "卡萨的平衡",
               "effect": "伙伴造成相当于你的主手武器伤害 60% 的额外攻击伤害",
-              "sourceUrl": "https://poe2db.tw/cn/The_Cathas_Balance",
+              "sourceUrl": "https://poe2db.tw/cn/The_M%C3%B3rrigans_Balance",
               "localized": {
                 "en": {
-                  "name": "The Catha's Balance",
+                  "name": "The Mórrigan's Balance",
                   "effect": "Companions gain added Attack damage equal to 60% of your main hand Weapon's damage"
                 }
               }
@@ -300,12 +300,12 @@
             },
             {
               "name": "心灵护命",
-              "effect": "充能不足时可以改为消耗魔力上限的 25% 触发咒符",
+              "effect": "充能不足时可以改为消耗魔力上限的 20% 触发咒符",
               "sourceUrl": "https://poe2db.tw/cn/Mind_Phylacteries",
               "localized": {
                 "en": {
                   "name": "Mind Phylacteries",
-                  "effect": "Can instead consume 25% of maximum Mana to trigger Charms with insufficient charges"
+                  "effect": "Can instead consume 20% of maximum Mana to trigger Charms with insufficient charges"
                 }
               }
             }
@@ -320,6 +320,136 @@
       "localized": {
         "en": {
           "name": "Huntress"
+        }
+      }
+    },
+    {
+      "id": "shadow",
+      "name": "暗影",
+      "englishName": "Shadow",
+      "sourceUrl": "https://poe2db.tw/cn/Shadow",
+      "image": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconDexIntFour.webp",
+      "ascendancies": [
+        {
+          "id": "assassin",
+          "name": "暗影大师",
+          "englishName": "Assassin",
+          "sourceUrl": "https://poe2db.tw/cn/Assassin",
+          "image": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconDexIntFour_Shadow1.webp",
+          "notables": [
+            {
+              "name": "Reaper's Touch",
+              "effect": "击败的稀有或传奇敌人每有一点威力值，获得 1 点死神之触 / 对稀有和传奇敌人造成的伤害总增 15%",
+              "sourceUrl": "https://poe2db.tw/cn/Reapers_Touch",
+              "localized": {
+                "en": {
+                  "name": "Reaper's Touch",
+                  "effect": "Gain 1 Reaper's Touch per Power of slain Rare or Unique Enemies / 15% more Damage against Rare and Unique enemies"
+                }
+              }
+            },
+            {
+              "name": "Soul Collector",
+              "effect": "被你击败的敌人每有 1 点威力，你就获得 1 点连杀。",
+              "sourceUrl": "https://poe2db.tw/cn/Soul_Collector",
+              "localized": {
+                "en": {
+                  "name": "Soul Collector",
+                  "effect": "Gain 1 Killstreak per Power of slain enemies"
+                }
+              }
+            },
+            {
+              "name": "Lethal Venom",
+              "effect": "你施加的中毒造成的伤害速度加快 30% / 无法对已被施加非腐化中毒的目标施加非腐化中毒",
+              "sourceUrl": "https://poe2db.tw/cn/Lethal_Venom",
+              "localized": {
+                "en": {
+                  "name": "Lethal Venom",
+                  "effect": "Poisons you inflict deal Damage 30% faster / Cannot inflict non-Necrotic Poison on targets already inflicted with non-Necrotic Poison"
+                }
+              }
+            },
+            {
+              "name": "Marked for Death",
+              "effect": "获得技能: Assassin's Mark",
+              "sourceUrl": "https://poe2db.tw/cn/Marked_for_Death",
+              "localized": {
+                "en": {
+                  "name": "Marked for Death",
+                  "effect": "Grants Skill: Assassin's Mark"
+                }
+              }
+            }
+          ],
+          "localized": {
+            "en": {
+              "name": "Assassin"
+            }
+          }
+        },
+        {
+          "id": "infiltrator",
+          "name": "Infiltrator",
+          "englishName": "Infiltrator",
+          "sourceUrl": "https://poe2db.tw/cn/Infiltrator",
+          "image": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconDexIntFour_Shadow2.webp",
+          "notables": [
+            {
+              "name": "Target: Maligaro's Workshop",
+              "effect": "你发现了马雷格罗工坊并偷走了灾厄毒液，获得： / • 施加的穿刺为灵体穿刺",
+              "sourceUrl": "https://poe2db.tw/cn/Target%3A_Maligaros_Workshop",
+              "localized": {
+                "en": {
+                  "name": "Target: Maligaro's Workshop",
+                  "effect": "You discovered Maligaro's Workshop and stole the Black Venom, granting: / • Impales inflicted are Spectral"
+                }
+              }
+            },
+            {
+              "name": "Target: The Lord's Labyrinth",
+              "effect": "获得技能: Dart Traps / 你偷偷潜入领主迷宫，并夺取了其防御为己所用： / • 当你的危害引爆时，触发飞镖陷阱",
+              "sourceUrl": "https://poe2db.tw/cn/Target%3A_The_Lords_Labyrinth",
+              "localized": {
+                "en": {
+                  "name": "Target: The Lord's Labyrinth",
+                  "effect": "Grants Skill: Dart Traps / You secretly entered the Lord's Labyrinth, taking its defences for your own: / • Trigger Dart Traps when one of your Hazards detonate"
+                }
+              }
+            },
+            {
+              "name": "Target: Cadigan's Forge",
+              "effect": "你潜入了卡古兰人的锻造厂，带着符文锻造的秘密归来： / • 已装备的胸甲每有 5 点护甲和闪避，符文结界上限 +1",
+              "sourceUrl": "https://poe2db.tw/cn/Target%3A_Cadigans_Forge",
+              "localized": {
+                "en": {
+                  "name": "Target: Cadigan's Forge",
+                  "effect": "You infiltrated the forges of Kalguur, and returned with the secrets of Runeforging: / • +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour"
+                }
+              }
+            },
+            {
+              "name": "The Grand Heist",
+              "effect": "",
+              "sourceUrl": "https://poe2db.tw/cn/The_Grand_Heist",
+              "localized": {
+                "en": {
+                  "name": "The Grand Heist",
+                  "effect": ""
+                }
+              }
+            }
+          ],
+          "localized": {
+            "en": {
+              "name": "Infiltrator"
+            }
+          }
+        }
+      ],
+      "localized": {
+        "en": {
+          "name": "Shadow"
         }
       }
     },
@@ -339,12 +469,12 @@
           "notables": [
             {
               "name": "武术专精",
-              "effect": "获得连击时，获得 1 个额外连击 / 使用技能时，每消耗一次连击，当前能量护盾充能延迟 -0.2 秒",
+              "effect": "使用技能时，每消耗一次连击，当前能量护盾充能延迟 -0.2 秒 / 获得连击时，获得 1 个额外连击",
               "sourceUrl": "https://poe2db.tw/cn/Martial_Adept",
               "localized": {
                 "en": {
                   "name": "Martial Adept",
-                  "effect": "When you gain Combo, gain 1 additional Combo / -0.2 seconds to current Energy Shield Recharge delay per Combo expended when using Skills"
+                  "effect": "-0.2 seconds to current Energy Shield Recharge delay per Combo expended when using Skills / When you gain Combo, gain 1 additional Combo"
                 }
               }
             },
@@ -408,34 +538,34 @@
             },
             {
               "name": "消灾的庇护",
-              "effect": "护甲的物理伤害减免由护甲和闪避值共同决定 / 闪避值总降 35%",
+              "effect": "护甲的物理伤害减免由护甲和闪避值共同决定 / 闪避值总降 25%",
               "sourceUrl": "https://poe2db.tw/cn/...and_Protect_me_from_Harm",
               "localized": {
                 "en": {
                   "name": "...and Protect me from Harm",
-                  "effect": "Physical Damage Reduction from Armour is based on your combined Armour and Evasion Rating / 35% less Evasion Rating"
+                  "effect": "Physical Damage Reduction from Armour is based on your combined Armour and Evasion Rating / 25% less Evasion Rating"
                 }
               }
             },
             {
               "name": "我即雷霆",
-              "effect": "获得相当于伤害 10% 的额外闪电伤害 / 使敌人感电时有 25% 的几率产生感电地面",
+              "effect": "获得等同于15%伤害的额外闪电伤害 / 使敌人感电时有 25% 的几率产生感电地面",
               "sourceUrl": "https://poe2db.tw/cn/I_am_the_Thunder...",
               "localized": {
                 "en": {
                   "name": "I am the Thunder...",
-                  "effect": "Gain 10% of Damage as Extra Lightning Damage / 25% chance on Shocking Enemies to created Shocked Ground"
+                  "effect": "Gain 15% of Damage as Extra Lightning Damage / 25% chance on Shocking Enemies to created Shocked Ground"
                 }
               }
             },
             {
               "name": "我即暴雪",
-              "effect": "获得相当于伤害 10% 的额外冰霜伤害 / 冻结敌人时产生冰缓地面",
+              "effect": "获得等同于15%伤害的额外冰霜伤害 / 冻结敌人时产生冰缓地面",
               "sourceUrl": "https://poe2db.tw/cn/I_am_the_Blizzard...",
               "localized": {
                 "en": {
                   "name": "I am the Blizzard...",
-                  "effect": "Gain 10% of Damage as Extra Cold Damage / On Freezing Enemies create Chilled Ground"
+                  "effect": "Gain 15% of Damage as Extra Cold Damage / On Freezing Enemies create Chilled Ground"
                 }
               }
             }
@@ -455,23 +585,23 @@
           "notables": [
             {
               "name": "内在动荡",
-              "effect": "施加元素异常状态时获得 1 点无常 / 不受无常伤害",
-              "sourceUrl": "https://poe2db.tw/cn/Inner_Turmoil",
+              "effect": "获得技能: Keeper of the Flame",
+              "sourceUrl": "https://poe2db.tw/cn/Order_of_the_Keepers",
               "localized": {
                 "en": {
-                  "name": "Inner Turmoil",
-                  "effect": "Gain 1 Volatility on inflicting an Elemental Ailment / Take no Damage from Volatility"
+                  "name": "Order of the Keepers",
+                  "effect": "Grants Skill: Keeper of the Flame"
                 }
               }
             },
             {
               "name": "解析",
-              "effect": "获得解析",
-              "sourceUrl": "https://poe2db.tw/cn/Unravelling",
+              "effect": "",
+              "sourceUrl": "https://poe2db.tw/cn/Threads_of_Chaos",
               "localized": {
                 "en": {
-                  "name": "Unravelling",
-                  "effect": "Grants Unravelling"
+                  "name": "Threads of Chaos",
+                  "effect": ""
                 }
               }
             },
@@ -488,12 +618,12 @@
             },
             {
               "name": "夏乌拉之赐",
-              "effect": "+10% 混沌抗性上限 / 混沌抗性翻倍",
+              "effect": "+10% 混沌抗性上限 / 受到的物理伤害的 20% 视作混沌伤害",
               "sourceUrl": "https://poe2db.tw/cn/Chayulas_Gift",
               "localized": {
                 "en": {
                   "name": "Chayula's Gift",
-                  "effect": "+10% to Maximum Chaos Resistance / Chaos Resistance is doubled"
+                  "effect": "+10% to Maximum Chaos Resistance / 20% of Physical Damage taken as Chaos Damage"
                 }
               }
             }
@@ -527,45 +657,45 @@
           "notables": [
             {
               "name": "贝达特的凝视",
-              "effect": "保留 25% 生命 / 每 6 生命上限 +1 魔力上限",
+              "effect": "保留 33% 生命 / 每 6 生命上限 +1 魔力上限",
               "sourceUrl": "https://poe2db.tw/cn/Beidats_Gaze",
               "localized": {
                 "en": {
                   "name": "Beidat's Gaze",
-                  "effect": "Reserves 25% of Life / +1 to Maximum Mana per 6 Maximum Life"
+                  "effect": "Reserves 33% of Life / +1 to Maximum Mana per 6 Maximum Life"
                 }
               }
             },
             {
               "name": "贝达特之手",
-              "effect": "保留 25% 生命 / 每 8 生命上限 +1 能量护盾上限",
+              "effect": "保留 33% 生命 / 每 8 生命上限 +1 能量护盾上限",
               "sourceUrl": "https://poe2db.tw/cn/Beidats_Hand",
               "localized": {
                 "en": {
                   "name": "Beidat's Hand",
-                  "effect": "Reserves 25% of Life / +1 to Maximum Energy Shield per 8 Maximum Life"
+                  "effect": "Reserves 33% of Life / +1 to Maximum Energy Shield per 8 Maximum Life"
                 }
               }
             },
             {
               "name": "贝达特的意志",
-              "effect": "保留 25% 生命 / 每 25 生命上限使精魂上限 +1",
+              "effect": "保留 33% 生命 / 每 25 生命上限使精魂上限 +1",
               "sourceUrl": "https://poe2db.tw/cn/Beidats_Will",
               "localized": {
                 "en": {
                   "name": "Beidat's Will",
-                  "effect": "Reserves 25% of Life / +1 to Maximum Spirit per 25 Maximum Life"
+                  "effect": "Reserves 33% of Life / +1 to Maximum Spirit per 25 Maximum Life"
                 }
               }
             },
             {
               "name": "重塑身躯",
-              "effect": "受到的物理伤害的 20% 视作混沌伤害 / 承受的闪电伤害有 20% 视为火焰伤害",
+              "effect": "承受的物理伤害有 15% 视为火焰伤害 / 承受的闪电伤害有 20% 视为火焰伤害",
               "sourceUrl": "https://poe2db.tw/cn/Altered_Flesh",
               "localized": {
                 "en": {
                   "name": "Altered Flesh",
-                  "effect": "20% of Physical Damage taken as Chaos Damage / 20% of Lightning Damage taken as Fire Damage"
+                  "effect": "15% of Physical Damage taken as Fire Damage / 20% of Lightning Damage taken as Fire Damage"
                 }
               }
             }
@@ -585,12 +715,12 @@
           "notables": [
             {
               "name": "创伤尖刺",
-              "effect": "每50 点当前生命使暴击伤害加成提高 1%",
-              "sourceUrl": "https://poe2db.tw/cn/Gore_Spike",
+              "effect": "获得技能: Blood Reservoir / 未保留的生命全满时不移除生命偷取效果",
+              "sourceUrl": "https://poe2db.tw/cn/Sanguine_Tides",
               "localized": {
                 "en": {
-                  "name": "Gore Spike",
-                  "effect": "1% increased Critical Damage Bonus per 50 current Life"
+                  "name": "Sanguine Tides",
+                  "effect": "Grants Skill: Blood Reservoir / Life Leech effects are not removed when Unreserved Life is Filled"
                 }
               }
             },
@@ -618,12 +748,12 @@
             },
             {
               "name": "赤红刀锋",
-              "effect": "元素伤害也作用于流血强度 / 你对被诅咒目标施加的流血效果为恶性",
+              "effect": "获得技能: 赤炼魔光",
               "sourceUrl": "https://poe2db.tw/cn/Blood_Barbs",
               "localized": {
                 "en": {
                   "name": "Blood Barbs",
-                  "effect": "Elemental Damage also Contributes to Bleeding Magnitude / Bleeding you inflict on Cursed targets is Aggravated"
+                  "effect": "Grants Skill: Exsanguinate"
                 }
               }
             }
@@ -866,7 +996,7 @@
             },
             {
               "name": "瓦拉煞的直觉",
-              "effect": "有 100% 的元素伤害伤害优先从魔力扣除",
+              "effect": "有 100% 的元素伤害优先从魔力扣除",
               "sourceUrl": "https://poe2db.tw/cn/Varashtas_Intuition",
               "localized": {
                 "en": {
@@ -916,12 +1046,12 @@
           "notables": [
             {
               "name": "裂地之灵",
-              "effect": "你对自己使用的猛击技能有 25% 的几率造成一次额外余震",
+              "effect": "你亲自使用的猛击技能有 35% 的溢出几率造成一次余震",
               "sourceUrl": "https://poe2db.tw/cn/Earthbreaker",
               "localized": {
                 "en": {
                   "name": "Earthbreaker",
-                  "effect": "25% chance for Slam Skills you use yourself to cause an additional Aftershock"
+                  "effect": "35% Surpassing chance for Slam Skills you use yourself to cause an Aftershock"
                 }
               }
             },
@@ -938,7 +1068,7 @@
             },
             {
               "name": "开山裂地",
-              "effect": "你对自己使用猛击技能时，每个第三次不产生裂缝的技能，会在原始范围前方及两侧额外产生 3 次余震",
+              "effect": "你亲自使用猛击技能时，每个第三次不产生裂缝的技能，会在原始范围前方及两侧额外产生 3 次余震",
               "sourceUrl": "https://poe2db.tw/cn/Mountain_Splitter",
               "localized": {
                 "en": {
@@ -1007,12 +1137,12 @@
             },
             {
               "name": "战争司号的呐喊",
-              "effect": "战吼引爆灵柩，造成其生命 25% 的物理伤害 / 忽略战吼的冷却时间",
+              "effect": "战吼引爆灵柩，造成其生命 25% 的物理伤害 / 使用战吼时不消耗冷却次数",
               "sourceUrl": "https://poe2db.tw/cn/Warcallers_Bellow",
               "localized": {
                 "en": {
                   "name": "Warcaller's Bellow",
-                  "effect": "Warcries Explode Corpses dealing 25% of their Life as Physical Damage / Ignore Warcry Cooldowns"
+                  "effect": "Warcries Explode Corpses dealing 25% of their Life as Physical Damage / Warcries do not expend their Cooldown when used"
                 }
               }
             }
@@ -1089,6 +1219,136 @@
       }
     },
     {
+      "id": "duelist",
+      "name": "决斗者",
+      "englishName": "Duelist",
+      "sourceUrl": "https://poe2db.tw/cn/Duelist",
+      "image": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrDexFour.webp",
+      "ascendancies": [
+        {
+          "id": "master-at-arms",
+          "name": "Master at Arms",
+          "englishName": "Master at Arms",
+          "sourceUrl": "https://poe2db.tw/cn/Master_at_Arms",
+          "image": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrDexFour_Duelist1.webp",
+          "notables": [
+            {
+              "name": "Manifold Master",
+              "effect": "6 点天赋点数变为武器组的天赋点数 / 获得一个额外的武器组 / 每个武器组可免费选择 1 项武器专精",
+              "sourceUrl": "https://poe2db.tw/cn/Manifold_Master",
+              "localized": {
+                "en": {
+                  "name": "Manifold Master",
+                  "effect": "6 Passive Skill Points become Weapon Set Skill Points / Gain an additional Weapon Set / Select 1 free Weapon Mastery for each Weapon Set"
+                }
+              }
+            },
+            {
+              "name": "Formative Years",
+              "effect": "选择一个你年少时习得的巧妙技巧",
+              "sourceUrl": "https://poe2db.tw/cn/Formative_Years",
+              "localized": {
+                "en": {
+                  "name": "Formative Years",
+                  "effect": "Select a clever trick learned in your youth"
+                }
+              }
+            },
+            {
+              "name": "Lessons in War",
+              "effect": "选择一个你在战团期间习得的技能 / 启用一组与所选技能相关的天赋",
+              "sourceUrl": "https://poe2db.tw/cn/Lessons_in_War",
+              "localized": {
+                "en": {
+                  "name": "Lessons in War",
+                  "effect": "Select a Skill learned from your time with a Warband / Enables a set of passives associated with the selected Skill"
+                }
+              }
+            },
+            {
+              "name": "Traditions of Combat",
+              "effect": "选择一种文化，学习并解锁天赋加成",
+              "sourceUrl": "https://poe2db.tw/cn/Traditions_of_Combat",
+              "localized": {
+                "en": {
+                  "name": "Traditions of Combat",
+                  "effect": "Choose a culture from which to learn and unlock passive benefits"
+                }
+              }
+            }
+          ],
+          "localized": {
+            "en": {
+              "name": "Master at Arms"
+            }
+          }
+        },
+        {
+          "id": "knight",
+          "name": "Knight",
+          "englishName": "Knight",
+          "sourceUrl": "https://poe2db.tw/cn/Knight",
+          "image": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrDexFour_Duelist2.webp",
+          "notables": [
+            {
+              "name": "Esteemed Mentor",
+              "effect": "获得技能: Summon Squire",
+              "sourceUrl": "https://poe2db.tw/cn/Esteemed_Mentor",
+              "localized": {
+                "en": {
+                  "name": "Esteemed Mentor",
+                  "effect": "Grants Skill: Summon Squire"
+                }
+              }
+            },
+            {
+              "name": "Glorious Entrance",
+              "effect": "获得技能: Liberator's Chariot",
+              "sourceUrl": "https://poe2db.tw/cn/Glorious_Entrance",
+              "localized": {
+                "en": {
+                  "name": "Glorious Entrance",
+                  "effect": "Grants Skill: Liberator's Chariot"
+                }
+              }
+            },
+            {
+              "name": "Bannerlord",
+              "effect": "",
+              "sourceUrl": "https://poe2db.tw/cn/Bannerlord",
+              "localized": {
+                "en": {
+                  "name": "Bannerlord",
+                  "effect": ""
+                }
+              }
+            },
+            {
+              "name": "Honourbound",
+              "effect": "获得技能: Honourbound Blade / 在场有稀有或传奇怪物时，每 2 秒获得 4 点胆魄",
+              "sourceUrl": "https://poe2db.tw/cn/Honourbound",
+              "localized": {
+                "en": {
+                  "name": "Honourbound",
+                  "effect": "Grants Skill: Honourbound Blade / Gain 4 Valour every 2 seconds while a Rare or Unique monster is in your Presence"
+                }
+              }
+            }
+          ],
+          "localized": {
+            "en": {
+              "name": "Knight"
+            }
+          }
+        }
+      ],
+      "localized": {
+        "en": {
+          "name": "Duelist"
+        }
+      }
+    },
+    {
       "id": "mercenary",
       "name": "佣兵",
       "englishName": "Mercenary",
@@ -1126,12 +1386,12 @@
             },
             {
               "name": "价高者得",
-              "effect": "旗帜每秒获得 5 点荣耀 / 你可以放置的旗帜数量没有上限",
+              "effect": "旗帜每秒获得 5 点荣耀 / 技能可以储存最多相当于其上限两倍的荣耀。",
               "sourceUrl": "https://poe2db.tw/cn/Whoever_Pays_Best",
               "localized": {
                 "en": {
                   "name": "Whoever Pays Best",
-                  "effect": "Banners gain 5 Glory per second / There is no Limit on the number of Banners you can place"
+                  "effect": "Banners gain 5 Glory per second / Skills can store up to double their maximum Glory"
                 }
               }
             },
@@ -1350,12 +1610,12 @@
           "notables": [
             {
               "name": "四季流转",
-              "effect": "当你在场时，敌人受到曝露效果 / 获得等同 10% 伤害的 1 个随机元素伤害",
+              "effect": "获得等同于10%伤害的额外1个随机元素伤害 / 当你在场时，敌人受到曝露效果",
               "sourceUrl": "https://poe2db.tw/cn/Turning_of_the_Seasons",
               "localized": {
                 "en": {
                   "name": "Turning of the Seasons",
-                  "effect": "Enemies in your Presence have Exposure / Gain 10% of Damage as Extra Damage of a random Element"
+                  "effect": "Gain 10% of Damage as Extra Damage of a random Element / Enemies in your Presence have Exposure"
                 }
               }
             },
