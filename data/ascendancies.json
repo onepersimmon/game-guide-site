@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:20:57.169Z",
+  "updatedAt": "2026-12-12T09:44:21.442Z",
   "source": {
     "name": "流亡2编年史 / PoE2DB",
     "url": "https://poe2db.tw/cn/Ascendancy_class"
@@ -219,7 +219,7 @@
               }
             },
             {
-              "name": "莫丽根的指引",
+              "name": "卡莎的指引",
               "effect": "雄鹿践踏结束时，获得 1 个活性鬼灵 / 雄鹿每跃击一次，造成的伤害总增 20%",
               "sourceUrl": "https://poe2db.tw/cn/The_Cathas_Guidance",
               "localized": {
@@ -241,7 +241,7 @@
               }
             },
             {
-              "name": "卡萨的平衡",
+              "name": "莫丽根的平衡",
               "effect": "伙伴造成相当于你的主手武器伤害 60% 的额外攻击伤害",
               "sourceUrl": "https://poe2db.tw/cn/The_M%C3%B3rrigans_Balance",
               "localized": {
@@ -332,13 +332,13 @@
       "ascendancies": [
         {
           "id": "assassin",
-          "name": "暗影大师",
+          "name": "刺客",
           "englishName": "Assassin",
           "sourceUrl": "https://poe2db.tw/cn/Assassin",
           "image": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconDexIntFour_Shadow1.webp",
           "notables": [
             {
-              "name": "Reaper's Touch",
+              "name": "死神之触",
               "effect": "击败的稀有或传奇敌人每有一点威力值，获得 1 点死神之触 / 对稀有和传奇敌人造成的伤害总增 15%",
               "sourceUrl": "https://poe2db.tw/cn/Reapers_Touch",
               "localized": {
@@ -349,7 +349,7 @@
               }
             },
             {
-              "name": "Soul Collector",
+              "name": "收魂者",
               "effect": "被你击败的敌人每有 1 点威力，你就获得 1 点连杀。",
               "sourceUrl": "https://poe2db.tw/cn/Soul_Collector",
               "localized": {
@@ -360,7 +360,7 @@
               }
             },
             {
-              "name": "Lethal Venom",
+              "name": "致命毒液",
               "effect": "你施加的中毒造成的伤害速度加快 30% / 无法对已被施加非腐化中毒的目标施加非腐化中毒",
               "sourceUrl": "https://poe2db.tw/cn/Lethal_Venom",
               "localized": {
@@ -371,8 +371,8 @@
               }
             },
             {
-              "name": "Marked for Death",
-              "effect": "获得技能: Assassin's Mark",
+              "name": "死亡印记",
+              "effect": "获得技能: 暗影印记",
               "sourceUrl": "https://poe2db.tw/cn/Marked_for_Death",
               "localized": {
                 "en": {
@@ -390,13 +390,13 @@
         },
         {
           "id": "infiltrator",
-          "name": "Infiltrator",
+          "name": "潜行者",
           "englishName": "Infiltrator",
           "sourceUrl": "https://poe2db.tw/cn/Infiltrator",
           "image": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconDexIntFour_Shadow2.webp",
           "notables": [
             {
-              "name": "Target: Maligaro's Workshop",
+              "name": "目标：马雷格罗的工坊",
               "effect": "你发现了马雷格罗工坊并偷走了灾厄毒液，获得： / • 施加的穿刺为灵体穿刺",
               "sourceUrl": "https://poe2db.tw/cn/Target%3A_Maligaros_Workshop",
               "localized": {
@@ -407,8 +407,8 @@
               }
             },
             {
-              "name": "Target: The Lord's Labyrinth",
-              "effect": "获得技能: Dart Traps / 你偷偷潜入领主迷宫，并夺取了其防御为己所用： / • 当你的危害引爆时，触发飞镖陷阱",
+              "name": "目标：帝王试炼迷宫",
+              "effect": "获得技能: 飞镖陷阱 / 你偷偷潜入领主迷宫，并夺取了其防御为己所用： / • 当你的危害引爆时，触发飞镖陷阱",
               "sourceUrl": "https://poe2db.tw/cn/Target%3A_The_Lords_Labyrinth",
               "localized": {
                 "en": {
@@ -418,7 +418,7 @@
               }
             },
             {
-              "name": "Target: Cadigan's Forge",
+              "name": "目标：卡迪甘的锻炉",
               "effect": "你潜入了卡古兰人的锻造厂，带着符文锻造的秘密归来： / • 已装备的胸甲每有 5 点护甲和闪避，符文结界上限 +1",
               "sourceUrl": "https://poe2db.tw/cn/Target%3A_Cadigans_Forge",
               "localized": {
@@ -429,7 +429,7 @@
               }
             },
             {
-              "name": "The Grand Heist",
+              "name": "惊天劫案",
               "effect": "",
               "sourceUrl": "https://poe2db.tw/cn/The_Grand_Heist",
               "localized": {
@@ -584,8 +584,8 @@
           "image": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconDexIntFourb_Monk3.webp",
           "notables": [
             {
-              "name": "内在动荡",
-              "effect": "获得技能: Keeper of the Flame",
+              "name": "守护者教团",
+              "effect": "获得技能: 守焰者",
               "sourceUrl": "https://poe2db.tw/cn/Order_of_the_Keepers",
               "localized": {
                 "en": {
@@ -595,7 +595,7 @@
               }
             },
             {
-              "name": "解析",
+              "name": "混沌丝缕",
               "effect": "",
               "sourceUrl": "https://poe2db.tw/cn/Threads_of_Chaos",
               "localized": {
@@ -714,8 +714,8 @@
           "image": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconIntFour_Witch2.webp",
           "notables": [
             {
-              "name": "创伤尖刺",
-              "effect": "获得技能: Blood Reservoir / 未保留的生命全满时不移除生命偷取效果",
+              "name": "血魔之潮",
+              "effect": "获得技能: 鲜血容器 / 未保留的生命全满时不移除生命偷取效果",
               "sourceUrl": "https://poe2db.tw/cn/Sanguine_Tides",
               "localized": {
                 "en": {
@@ -1161,7 +1161,7 @@
           "image": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrFourb_Warrior3.webp",
           "notables": [
             {
-              "name": "锻炉的热浪",
+              "name": "锻炉热浪",
               "effect": "获得技能: 击中时火焰法术",
               "sourceUrl": "https://poe2db.tw/cn/Heat_of_the_Forge",
               "localized": {
@@ -1227,13 +1227,13 @@
       "ascendancies": [
         {
           "id": "master-at-arms",
-          "name": "Master at Arms",
+          "name": "武器大师",
           "englishName": "Master at Arms",
           "sourceUrl": "https://poe2db.tw/cn/Master_at_Arms",
           "image": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrDexFour_Duelist1.webp",
           "notables": [
             {
-              "name": "Manifold Master",
+              "name": "多面大师",
               "effect": "6 点天赋点数变为武器组的天赋点数 / 获得一个额外的武器组 / 每个武器组可免费选择 1 项武器专精",
               "sourceUrl": "https://poe2db.tw/cn/Manifold_Master",
               "localized": {
@@ -1244,7 +1244,7 @@
               }
             },
             {
-              "name": "Formative Years",
+              "name": "成长岁月",
               "effect": "选择一个你年少时习得的巧妙技巧",
               "sourceUrl": "https://poe2db.tw/cn/Formative_Years",
               "localized": {
@@ -1255,7 +1255,7 @@
               }
             },
             {
-              "name": "Lessons in War",
+              "name": "战争之课",
               "effect": "选择一个你在战团期间习得的技能 / 启用一组与所选技能相关的天赋",
               "sourceUrl": "https://poe2db.tw/cn/Lessons_in_War",
               "localized": {
@@ -1266,7 +1266,7 @@
               }
             },
             {
-              "name": "Traditions of Combat",
+              "name": "战斗传统",
               "effect": "选择一种文化，学习并解锁天赋加成",
               "sourceUrl": "https://poe2db.tw/cn/Traditions_of_Combat",
               "localized": {
@@ -1285,14 +1285,14 @@
         },
         {
           "id": "knight",
-          "name": "Knight",
+          "name": "骑士",
           "englishName": "Knight",
           "sourceUrl": "https://poe2db.tw/cn/Knight",
           "image": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrDexFour_Duelist2.webp",
           "notables": [
             {
-              "name": "Esteemed Mentor",
-              "effect": "获得技能: Summon Squire",
+              "name": "尊崇导师",
+              "effect": "获得技能: 召唤侍从",
               "sourceUrl": "https://poe2db.tw/cn/Esteemed_Mentor",
               "localized": {
                 "en": {
@@ -1302,8 +1302,8 @@
               }
             },
             {
-              "name": "Glorious Entrance",
-              "effect": "获得技能: Liberator's Chariot",
+              "name": "荣耀登场",
+              "effect": "获得技能: 解放者战车",
               "sourceUrl": "https://poe2db.tw/cn/Glorious_Entrance",
               "localized": {
                 "en": {
@@ -1313,7 +1313,7 @@
               }
             },
             {
-              "name": "Bannerlord",
+              "name": "战旗领主",
               "effect": "",
               "sourceUrl": "https://poe2db.tw/cn/Bannerlord",
               "localized": {
@@ -1324,8 +1324,8 @@
               }
             },
             {
-              "name": "Honourbound",
-              "effect": "获得技能: Honourbound Blade / 在场有稀有或传奇怪物时，每 2 秒获得 4 点胆魄",
+              "name": "荣誉誓约",
+              "effect": "获得技能: 荣誉之刃 / 在场有稀有或传奇怪物时，每 2 秒获得 4 点胆魄",
               "sourceUrl": "https://poe2db.tw/cn/Honourbound",
               "localized": {
                 "en": {
