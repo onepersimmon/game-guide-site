@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:54:07.627Z",
+  "updatedAt": "2026-12-14T14:27:18.485Z",
   "source": "https://www.pathofexile.com/api/trade2/data/items",
   "result": [
     {
@@ -1209,6 +1209,9 @@
         },
         {
           "type": "Runeforged Reckoner Jacket"
+        },
+        {
+          "type": "Runemastered Torment Jacket"
         },
         {
           "type": "Umbral Garb"
@@ -4143,6 +4146,9 @@
         },
         {
           "type": "Aegis Buckler"
+        },
+        {
+          "type": "Runeforged Aegis Buckler"
         },
         {
           "type": "Runeforged Leather Buckler"
@@ -8538,6 +8544,14 @@
           }
         },
         {
+          "type": "Runemastered Torment Jacket",
+          "text": "Zerphi's Serape Runemastered Torment Jacket",
+          "name": "Zerphi's Serape",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Scalper's Jacket",
           "text": "Zerphi's Serape Scalper's Jacket (Legacy)",
           "name": "Zerphi's Serape",
@@ -9880,6 +9894,9 @@
         },
         {
           "type": "Legacy of Blackbraid"
+        },
+        {
+          "type": "Legacy of Bluetongue"
         },
         {
           "type": "Legacy of Brain Rattler"
@@ -12347,6 +12364,9 @@
           "type": "Gouge"
         },
         {
+          "type": "Greatwolf's Bane"
+        },
+        {
           "type": "Growing Storm"
         },
         {
@@ -12764,6 +12784,9 @@
           "type": "Sevira's Devotion"
         },
         {
+          "type": "Sevira's Malice"
+        },
+        {
           "type": "Sharpened Blades"
         },
         {
@@ -12771,6 +12794,9 @@
         },
         {
           "type": "Shock Siphon"
+        },
+        {
+          "type": "Silas' Hunger"
         },
         {
           "type": "Sitting Duck"
@@ -13430,6 +13456,9 @@
           "type": "Leverage"
         },
         {
+          "type": "Lightning Inhibitor"
+        },
+        {
           "type": "Living Lightning I"
         },
         {
@@ -13443,6 +13472,9 @@
         },
         {
           "type": "Loyalty"
+        },
+        {
+          "type": "Lundara's Gale"
         },
         {
           "type": "Magnetic Remnants"
@@ -14053,7 +14085,13 @@
           "type": "Breachlord Sac"
         },
         {
+          "type": "Sevira's First Signet"
+        },
+        {
           "type": "Sevira's Third Signet"
+        },
+        {
+          "type": "Sevira's Second Signet"
         },
         {
           "type": "Raven's Reflection"
