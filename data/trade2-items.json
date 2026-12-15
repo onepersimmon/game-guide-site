@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T14:27:18.485Z",
+  "updatedAt": "2026-12-15T14:07:36.882Z",
   "source": "https://www.pathofexile.com/api/trade2/data/items",
   "result": [
     {
@@ -2939,6 +2939,9 @@
           "type": "Runeforged Buckled Wraps"
         },
         {
+          "type": "Runemastered Buckled Wraps"
+        },
+        {
           "type": "Furtive Wraps"
         },
         {
@@ -4434,6 +4437,9 @@
         },
         {
           "type": "Grand Targe"
+        },
+        {
+          "type": "Runeforged Grand Targe"
         },
         {
           "type": "Ironwood Targe"
@@ -6573,6 +6579,14 @@
         {
           "type": "Buckled Wraps",
           "text": "Killjoy Buckled Wraps",
+          "name": "Killjoy",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Runemastered Buckled Wraps",
+          "text": "Killjoy Runemastered Buckled Wraps",
           "name": "Killjoy",
           "flags": {
             "unique": true
@@ -9977,6 +9991,9 @@
           "type": "Legacy of Gatecrasher"
         },
         {
+          "type": "Legacy of Greentusk"
+        },
+        {
           "type": "Legacy of Greymake"
         },
         {
@@ -12391,6 +12408,9 @@
           "type": "Hourglass"
         },
         {
+          "type": "Hyrri's Draw"
+        },
+        {
           "type": "Ice Bite I"
         },
         {
@@ -13307,6 +13327,9 @@
         },
         {
           "type": "Selfless Remnants"
+        },
+        {
+          "type": "Fire Inhibitor"
         },
         {
           "type": "First Blood"
