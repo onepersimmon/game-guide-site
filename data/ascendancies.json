@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T21:12:25.577Z",
+  "updatedAt": "2026-12-17T06:04:35.892Z",
   "source": {
     "name": "流亡2编年史 / PoE2DB",
     "url": "https://poe2db.tw/cn/Ascendancy_class"
@@ -474,7 +474,7 @@
               "localized": {
                 "en": {
                   "name": "Martial Adept",
-                  "effect": "-0.2 seconds to current Energy Shield Recharge delay per Combo expended when using Skills / When you gain Combo, gain 1 additional Combo"
+                  "effect": "When you gain Combo, gain 1 additional Combo / -0.2 seconds to current Energy Shield Recharge delay per Combo expended when using Skills"
                 }
               }
             },
@@ -485,7 +485,7 @@
               "localized": {
                 "en": {
                   "name": "Martial Master",
-                  "effect": "Skills can build and retain Combo regardless of Weapon Set / Gain Combo from all Attack Hits"
+                  "effect": "Gain Combo from all Attack Hits / Skills can build and retain Combo regardless of Weapon Set"
                 }
               }
             },
@@ -990,7 +990,7 @@
               "localized": {
                 "en": {
                   "name": "The Fourth Teaching",
-                  "effect": "-1 second to base Energy Shield Recharge delay / 40% more Energy Shield Recharge Rate while on Low Energy Shield"
+                  "effect": "40% more Energy Shield Recharge Rate while on Low Energy Shield / -1 second to base Energy Shield Recharge delay"
                 }
               }
             },
@@ -1648,7 +1648,7 @@
               "localized": {
                 "en": {
                   "name": "Reactive Growth",
-                  "effect": "10% less Elemental Damage taken / Adapt 1 times to the highest Elemental Damage Type of each Hit you take"
+                  "effect": "Adapt 1 times to the highest Elemental Damage Type of each Hit you take / 10% less Elemental Damage taken"
                 }
               }
             }

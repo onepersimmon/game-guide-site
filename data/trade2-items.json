@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T21:12:26.479Z",
+  "updatedAt": "2026-12-17T06:04:36.615Z",
   "source": "https://www.pathofexile.com/api/trade2/data/items",
   "result": [
     {
@@ -2100,6 +2100,9 @@
         },
         {
           "type": "Runeforged Cavalry Boots"
+        },
+        {
+          "type": "Runemastered Studded Boots"
         },
         {
           "type": "Lizardscale Boots"
@@ -8216,6 +8219,14 @@
           }
         },
         {
+          "type": "Runemastered Studded Boots",
+          "text": "Thunderstep Runemastered Studded Boots",
+          "name": "Thunderstep",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Maraketh Cuirass",
           "text": "Titanrot Cataphract Maraketh Cuirass",
           "name": "Titanrot Cataphract",
@@ -8638,7 +8649,7 @@
           "type": "Scarlet Hide"
         },
         {
-          "type": "Crimson Leather"
+          "type": "Sanguar Thread"
         },
         {
           "type": "Bloodvial of Eldra"
@@ -8656,7 +8667,7 @@
           "type": "Vermilion Gold"
         },
         {
-          "type": "Crimson Silver"
+          "type": "Sanguar Oil"
         },
         {
           "type": "Bloodvial of Komaki"
@@ -8677,7 +8688,7 @@
           "type": "Crimson Iron"
         },
         {
-          "type": "Crimson Copper"
+          "type": "Sanguar Resin"
         },
         {
           "type": "Artificer's Orb"
