@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:58:37.147Z",
+  "updatedAt": "2026-12-18T22:09:02.036Z",
   "source": {
     "name": "B 站公开搜索",
     "queries": [
@@ -9,6 +9,45 @@
     "bilibiliSearchUrl": "https://search.bilibili.com/all?keyword=POE2%20%E5%BC%80%E8%8D%92"
   },
   "items": [
+    {
+      "id": "bilibili-BV1vVUvzcEko",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "流放之路2 决斗者 超简单旋风斩 开荒 一路秒杀 5级启动 （4）",
+      "summary": "喜欢请点个关注获取文档",
+      "author": "宛如野兔",
+      "publishedAt": "2026-12-18T17:55:53.000Z",
+      "href": "https://www.bilibili.com/video/av117808587349658",
+      "cover": "https://i1.hdslb.com/bfs/archive/98335c6d5d9087866bb03c11d8cd276bcea828bf.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV1MMUizWEhW",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "流放之路2 泰坦炼狱步伐闪打，这么硬的闪打你见过没，教你从 开荒 到毕业（内含文档）",
+      "summary": "由于时间仓促，写的文档可能不太美观，有什么想问的或者我说的不对的地方，欢迎在评论区讨论或者私聊我。 泰坦炼狱步伐闪打，从开荒到毕业：https://docs.qq.com/doc/DSkJtUUFGbGxyTkxZ 异界稳定版pob：https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/%E9%BB%92%E3%81%AE%E8%8E%B2-0812/%E4%B9%94%E7%BA%B3%E6%A3%AE%E6%9C%AC%E4%BA%",
+      "author": "麻仓黑",
+      "publishedAt": "2026-12-18T16:36:57.000Z",
+      "href": "https://www.bilibili.com/video/av117808251797856",
+      "cover": "https://i0.hdslb.com/bfs/archive/f42cc44819fb15ff9877e58b093757250dc640fd.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV1pBUYzKEPu",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "【 流放2 】飞火神40秒1张图|1.0时停烧毁暗金人|8件暗金|好玩",
+      "summary": "8件暗金，随便配配就自走，玩爽了 人物链接 低配：https://poe.ninja/poe2/pob/2f024 高配：https://www.wegame.com.cn/helper/poe2/#/share/glYCmZBVBX2KF69_iP67sw0BkjEapDZgyzs0uN3fJrc-F0K6QJYW6HuZj5SgTiyO",
+      "author": "赵振豪plus",
+      "publishedAt": "2026-12-18T14:06:57.000Z",
+      "href": "https://www.bilibili.com/video/av117807681376722",
+      "cover": "https://i2.hdslb.com/bfs/archive/692938fdfce90159b5cd633907b011bd50a00e02.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
     {
       "id": "bilibili-BV1KMUez1EGF",
       "platform": "bilibili",
@@ -45,45 +84,6 @@
       "publishedAt": "2026-12-18T09:40:46.000Z",
       "href": "https://www.bilibili.com/video/av117806641250416",
       "cover": "https://i2.hdslb.com/bfs/archive/3b6d43441f71f207e090aa5196c4ea8aa3030050.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1uoUhzLEz8",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "【 流放之路2 1.0】流血决斗者第1至6章 开荒 ｜武器大师三组武器怎么绑？首领连招逐键拆解",
-      "summary": "原视频汉化输出，BDBD｜1.0 爆破失血武器大师决斗者:https://52bd.com/s/TCFs 一把双手剑，怎么分给三组技能用？ 我是紫熏。刚上岸我用双剑招架，切双手剑接迅猛突刺。打完惩罚者，五阶先拿连环突刺，再拿撕裂冲刺。06:21 看伯爵血条，第三下挂流血，撕裂冲刺消耗暗红那截失血。 我建议第二章七阶就去长矛栏找狂野怒火，片中到第四章才开始用。 第三章点出多面大师，把同一把双手剑锁到三组。第一组毁灭配浸血之刃。第二组信念配连环突刺，能连钻两次，可以拆掉渐入佳境一。第三组决心配撕裂冲刺。冲刺",
-      "author": "紫熏-AI配装",
-      "publishedAt": "2026-12-18T08:51:58.000Z",
-      "href": "https://www.bilibili.com/video/av117806439860638",
-      "cover": "https://i2.hdslb.com/bfs/archive/c12025b9d2c47fa3d5a2770970b1cea634052ee9.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1uoUhzLErW",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "流放之路2 光明太贵？低成本制作，隐藏小机制全物品通用",
-      "summary": "BD可以看鬼鬼派克，推荐有猎首或者法血再启动，不然不如地炼",
-      "author": "迷之mian",
-      "publishedAt": "2026-12-18T08:48:59.000Z",
-      "href": "https://www.bilibili.com/video/av117806439860584",
-      "cover": "https://i1.hdslb.com/bfs/archive/f1adaeb30811db455e4bf24cea3c98c0c13b4039.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1gRUhz2Esb",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "【PDD】 流放之路2开荒 给五五开看自己伤害技能，只见屏幕所有怪瞬间全部秒杀。开哥瞬间看懵",
-      "summary": "来源：2026.12.18 流放之路Ace直播",
-      "author": "金国王BryanLyndon",
-      "publishedAt": "2026-12-18T08:34:52.000Z",
-      "href": "https://www.bilibili.com/video/av117806389528855",
-      "cover": "https://i0.hdslb.com/bfs/archive/cedf370cd13a36857ce61f4de13acb24998dcca4.jpg",
       "query": "流放之路2 开荒",
       "source": "B 站公开搜索"
     }
