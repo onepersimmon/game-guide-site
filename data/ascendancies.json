@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:14:03.816Z",
+  "updatedAt": "2026-12-18T05:35:09.797Z",
   "source": {
     "name": "流亡2编年史 / PoE2DB",
     "url": "https://poe2db.tw/cn/Ascendancy_class"
@@ -469,7 +469,7 @@
           "notables": [
             {
               "name": "武术专精",
-              "effect": "使用技能时，每消耗一次连击，当前能量护盾充能延迟 -0.2 秒 / 获得连击时，获得 1 个额外连击",
+              "effect": "获得连击时，获得 1 个额外连击 / 使用技能时，每消耗一次连击，当前能量护盾充能延迟 -0.2 秒",
               "sourceUrl": "https://poe2db.tw/cn/Martial_Adept",
               "localized": {
                 "en": {
@@ -480,7 +480,7 @@
             },
             {
               "name": "武术大师",
-              "effect": "技能可在不考虑武器组的情况下继续并保留连击 / 从所有攻击击中获得连击",
+              "effect": "从所有攻击击中获得连击 / 技能可在不考虑武器组的情况下继续并保留连击",
               "sourceUrl": "https://poe2db.tw/cn/Martial_Master",
               "localized": {
                 "en": {
@@ -985,7 +985,7 @@
             },
             {
               "name": "第四教义",
-              "effect": "基础能量护盾充能延迟 -1 秒 / 处于低能量护盾状态时，能量护盾充能率总增 40%",
+              "effect": "处于低能量护盾状态时，能量护盾充能率总增 40% / 基础能量护盾充能延迟 -1 秒",
               "sourceUrl": "https://poe2db.tw/cn/The_Fourth_Teaching",
               "localized": {
                 "en": {
@@ -1643,7 +1643,7 @@
             },
             {
               "name": "应激生长",
-              "effect": "受到的元素伤害总降 10% / 每次受到击中时，你会适应击中伤害最高的元素伤害类型 1 次",
+              "effect": "每次受到击中时，你会适应击中伤害最高的元素伤害类型 1 次 / 受到的元素伤害总降 10%",
               "sourceUrl": "https://poe2db.tw/cn/Reactive_Growth",
               "localized": {
                 "en": {

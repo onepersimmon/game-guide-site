@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:14:04.770Z",
+  "updatedAt": "2026-12-18T05:35:10.282Z",
   "source": "https://www.pathofexile.com/api/trade2/data/items",
   "result": [
     {
@@ -4146,6 +4146,9 @@
         },
         {
           "type": "Array Buckler"
+        },
+        {
+          "type": "Runeforged Array Buckler"
         },
         {
           "type": "Runemastered Array Buckler"
