@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:16:10.682Z",
+  "updatedAt": "2026-12-20T12:34:54.938Z",
   "source": "https://www.pathofexile.com/api/trade2/data/items",
   "result": [
     {
@@ -16129,16 +16129,16 @@
           }
         },
         {
-          "type": "Runeforged Felled Greatclub",
-          "text": "Hoghunt Runeforged Felled Greatclub",
+          "type": "Runemastered Felled Greatclub",
+          "text": "Hoghunt Runemastered Felled Greatclub",
           "name": "Hoghunt",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runemastered Felled Greatclub",
-          "text": "Hoghunt Runemastered Felled Greatclub",
+          "type": "Runeforged Felled Greatclub",
+          "text": "Hoghunt Runeforged Felled Greatclub",
           "name": "Hoghunt",
           "flags": {
             "unique": true
@@ -16265,14 +16265,6 @@
           }
         },
         {
-          "type": "Broadsword",
-          "text": "INCOMPLETE Broadsword",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
           "type": "Simple Dagger",
           "text": "INCOMPLETE Simple Dagger",
           "name": "INCOMPLETE",
@@ -16281,16 +16273,24 @@
           }
         },
         {
-          "type": "Bastard Sword",
-          "text": "INCOMPLETE Bastard Sword",
+          "type": "Bearded Axe",
+          "text": "INCOMPLETE Bearded Axe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Bearded Axe",
-          "text": "INCOMPLETE Bearded Axe",
+          "type": "Broadsword",
+          "text": "INCOMPLETE Broadsword",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Bastard Sword",
+          "text": "INCOMPLETE Bastard Sword",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16667,16 +16667,16 @@
           }
         },
         {
-          "type": "Runeforged Tense Crossbow",
-          "text": "Rampart Raptor Runeforged Tense Crossbow",
+          "type": "Runemastered Tense Crossbow",
+          "text": "Rampart Raptor Runemastered Tense Crossbow",
           "name": "Rampart Raptor",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runemastered Tense Crossbow",
-          "text": "Rampart Raptor Runemastered Tense Crossbow",
+          "type": "Runeforged Tense Crossbow",
+          "text": "Rampart Raptor Runeforged Tense Crossbow",
           "name": "Rampart Raptor",
           "flags": {
             "unique": true
