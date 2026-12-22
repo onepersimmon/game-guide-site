@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:19:02.025Z",
+  "updatedAt": "2026-12-22T23:16:44.951Z",
   "source": {
     "name": "B 站公开搜索",
     "queries": [
@@ -9,6 +9,58 @@
     "bilibiliSearchUrl": "https://search.bilibili.com/all?keyword=POE2%20%E5%BC%80%E8%8D%92"
   },
   "items": [
+    {
+      "id": "bilibili-BV1XhUCzDE2Q",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "【 流放之路2 】新手决斗首选流派！轻松 开荒 ！",
+      "summary": "https://www.youtube.com/watch?v=gEvHycx6De4 从开荒到毕业一条龙！全流派打造！皮肤！随时安排！效率直接拉满！",
+      "author": "超新星暗黑四",
+      "publishedAt": "2026-12-22T18:18:07.000Z",
+      "href": "https://www.bilibili.com/video/av117831320537539",
+      "cover": "https://i2.hdslb.com/bfs/archive/74a25d6531149057a394dde1624dabb823939c8f.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV1w5UCzYEw5",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "[双语] 流放之路2 首周5套流派推荐 从低预算 开荒 到终局搬砖全覆盖 kwNrquRfBLk",
+      "summary": "原视频：5 krasse Builds für PoE 2 1.0! 原作者：Lowepe 发布日期：2026-12-21 视频链接：https://www.youtube.com/watch?v=kwNrquRfBLk 简介：1.0首周就选出五套从开荒到终局全覆盖的流派，预算高低丰俭由人，总有一套适合你。 剔骨武器大师低投入就能刷200%迷雾深渊，作者靠它刷了几百个神圣石，实测效率极高；末日将至诅咒爆炸玩法诅咒DPS可达两百万，狱火师和Bloodmage双路线可选；Pillar of Squire",
+      "author": "环球游戏摸鱼社",
+      "publishedAt": "2026-12-22T17:40:29.000Z",
+      "href": "https://www.bilibili.com/video/av117831169541489",
+      "cover": "https://i0.hdslb.com/bfs/archive/42e2bd7883e0eddc7ae10ee75bccbf23312e0972.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV1pRUCzNEvt",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "[双语]零暗金零交易通关！ 流放之路2 决斗者充能劈砍裸装 开荒 全攻略 RoDEClhI8Bw",
+      "summary": "原视频：[1.0] 패스 오브 엑자일 2 듀얼리스트 맨땅 스타터 가이드 [최적화 충전 베기] 原作者：더큐TV_TheQ 发布日期：2026-12-22 视频链接：https://www.youtube.com/watch?v=RoDEClhI8Bw 简介：1.0联盟决斗者裸装开荒，不依赖暗金装备和交易，纯SSF也能一路推进剧情。核心思路是染血刀刃备战姿态配合充能劈砍交替输出，铺好裂地分离的埋藏刀刃后扔出风暴之海导管，闪电连锁直接清场，操作门槛极低谁都能上手。作者实测即使抗性全被破也能稳过剧情，",
+      "author": "环球游戏摸鱼社",
+      "publishedAt": "2026-12-22T17:12:07.000Z",
+      "href": "https://www.bilibili.com/video/av117831068818980",
+      "cover": "https://i0.hdslb.com/bfs/archive/6e289c0d971b0edf15a0299f290b169ed72a0a4f.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV171UyzcEed",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "【 流放之路2 】超细节新手向-超爽决斗者轻松碾压剧情 开荒 全流程",
+      "summary": "两个技能：浴血之刃+充能打击，从头打到尾，独狼模式全程不卡官。具体细节看视频",
+      "author": "飞花满天",
+      "publishedAt": "2026-12-22T15:02:45.000Z",
+      "href": "https://www.bilibili.com/video/av117830515229767",
+      "cover": "https://i2.hdslb.com/bfs/archive/9901a5cb567ad4ecb75c4409ac015340f83eca59.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
     {
       "id": "bilibili-BV1bBUrzMEX8",
       "platform": "bilibili",
@@ -32,58 +84,6 @@
       "publishedAt": "2026-12-22T12:04:16.000Z",
       "href": "https://www.bilibili.com/video/av117829860858144",
       "cover": "https://i1.hdslb.com/bfs/archive/103ac9410ed23d7098cf25e3f2f08ccbc480f378.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1GgUkzjEGv",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "【 流放之路2 】1.0最享受的重练bd之一雷霆大跳",
-      "summary": "哇，之前版本开荒受的苦都算什么，雷霆大跳大人实在是太权威了，开荒玩这个，不笑算我输 天赋：找范围效果、攻击速度、攻击增加即可 技能链接： 雷霆衝擊（鞋子自带）：元素武裝2-閃電專精-增幅光環2-近身戰2 躍擊（锤子技能）：疾速攻擊2-神聖降臨-盛怒3-活栓 灰燼之捷： 閃電之捷：",
-      "author": "奚落Yuki",
-      "publishedAt": "2026-12-22T11:50:35.000Z",
-      "href": "https://www.bilibili.com/video/av117829793746897",
-      "cover": "https://i2.hdslb.com/bfs/archive/9ff05cf823187132464af74c536715615f2a0ca4.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1WMUCzqE9j",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "【 流放2 】 开荒 地炼 新手进阶防御指南 盾锤双修+格挡秒回",
-      "summary": "感谢耐心观看！觉得不错恳请点赞+投币支持一下~有关注的话就更好辣！ 【攻略说明】相关攻略关注就有自动回复，直接拿就行！！ 【关于本期视频】本期视频属于药水衣的进阶防御版，强力建议新手先学会药水衣的秒回体系+怒火体系！新手可能有理解难度，然后再看本期视频的盾锤双修+格挡体系！记得耐心观看，有什么问题都可以问。 这是「地炼」这套 BD 的新手提升向猴戏，实在看不懂可以直播间问我！ 【视频重点注意】 1.秒回怒火体系：一定先看上期视频的进阶药水衣！ 2.巨人之血：无惩罚拿双手锤+斯瓦林盾牌 3.榴弹充能：药剂充",
-      "author": "枫向标GAME",
-      "publishedAt": "2026-12-22T09:59:37.000Z",
-      "href": "https://www.bilibili.com/video/av117829357670383",
-      "cover": "https://i1.hdslb.com/bfs/archive/b8c938beec76c7307fb7742de837fc8f4a5b547b.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1DDU6zgEoq",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "[双语]12万角色数据排名！ 流放之路2 全职业从最差到最强，热门升华竟只占前1000的2% I7OsPGdwn9k",
-      "summary": "原视频：The Ultimate Class Tier List for 1.0 | Path of Exile 2 原作者：Livibee 发布日期：2026-12-21 视频链接：https://www.youtube.com/watch?v=I7OsPGdwn9k 简介：12.4万角色数据+前1000天梯，流放之路2全职业从最差到最强排名。热门不等于最强——武器大师占天梯20%却只有19个角色进前1000，而最冷门的游侠反而在终局三维度碾压全场。 六个维度打分：终局刷图、终局Boss、战役升级",
-      "author": "环球游戏摸鱼社",
-      "publishedAt": "2026-12-22T06:27:37.000Z",
-      "href": "https://www.bilibili.com/video/av117828518675685",
-      "cover": "https://i0.hdslb.com/bfs/archive/55a8027aa49a1ee0e4c1692f584f598c0f6efefd.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1dWUrzmExW",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "流放之路2 最新最酷的器灵[自动C小工具]免费分享给大家！助力每一位有梦想的铁匠！",
-      "summary": "大佬B站ID：涧清清 丘丘群：980993788 就在群文件下载哈 然后接造车接修车，纯血铁匠",
-      "author": "芒果是鱼子酱",
-      "publishedAt": "2026-12-22T05:41:26.000Z",
-      "href": "https://www.bilibili.com/video/av117828350975586",
-      "cover": "https://i2.hdslb.com/bfs/archive/b23aee02e8adc61401e6f82446fe90135797beff.jpg",
       "query": "流放之路2 开荒",
       "source": "B 站公开搜索"
     }
