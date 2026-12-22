@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:44:13.653Z",
+  "updatedAt": "2026-12-22T14:18:58.689Z",
   "source": "https://www.pathofexile.com/api/trade2/data/items",
   "result": [
     {
@@ -15760,16 +15760,16 @@
           }
         },
         {
-          "type": "Runeforged Studded Greatclub",
-          "text": "Brain Rattler Runeforged Studded Greatclub",
+          "type": "Runemastered Studded Greatclub",
+          "text": "Brain Rattler Runemastered Studded Greatclub",
           "name": "Brain Rattler",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runemastered Studded Greatclub",
-          "text": "Brain Rattler Runemastered Studded Greatclub",
+          "type": "Runeforged Studded Greatclub",
+          "text": "Brain Rattler Runeforged Studded Greatclub",
           "name": "Brain Rattler",
           "flags": {
             "unique": true
@@ -16233,14 +16233,6 @@
           }
         },
         {
-          "type": "Chain Flail",
-          "text": "INCOMPLETE Chain Flail",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
           "type": "Hook Axe",
           "text": "INCOMPLETE Hook Axe",
           "name": "INCOMPLETE",
@@ -16297,6 +16289,14 @@
           }
         },
         {
+          "type": "Holy Flail",
+          "text": "INCOMPLETE Holy Flail",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Arched Greataxe",
           "text": "INCOMPLETE Arched Greataxe",
           "name": "INCOMPLETE",
@@ -16313,16 +16313,16 @@
           }
         },
         {
-          "type": "Moon Dagger",
-          "text": "INCOMPLETE Moon Dagger",
+          "type": "Chain Flail",
+          "text": "INCOMPLETE Chain Flail",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Holy Flail",
-          "text": "INCOMPLETE Holy Flail",
+          "type": "Moon Dagger",
+          "text": "INCOMPLETE Moon Dagger",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
