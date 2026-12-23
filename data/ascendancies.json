@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:01:19.404Z",
+  "updatedAt": "2026-12-23T23:12:12.020Z",
   "source": {
     "name": "流亡2编年史 / PoE2DB",
     "url": "https://poe2db.tw/cn/Ascendancy_class"
@@ -1557,7 +1557,7 @@
               "localized": {
                 "en": {
                   "name": "Entwined Realities",
-                  "effect": "Non-Keystone Passive Skills in Medium Radius of allocated Keystone Passive Skills can be allocated without being connected to your tree"
+                  "effect": "Non-Keystone Passive Skills in Very Large Radius of allocated Keystone Passive Skills can be allocated without being connected to your tree"
                 }
               }
             },

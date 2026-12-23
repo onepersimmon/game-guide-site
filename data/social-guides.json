@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:01:24.123Z",
+  "updatedAt": "2026-12-23T23:12:16.034Z",
   "source": {
     "name": "B 站公开搜索",
     "queries": [
@@ -9,6 +9,32 @@
     "bilibiliSearchUrl": "https://search.bilibili.com/all?keyword=POE2%20%E5%BC%80%E8%8D%92"
   },
   "items": [
+    {
+      "id": "bilibili-BV1ZSSnzAEof",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "流放之路2 1.0 白僧异界初尝试，专家服8d造价，能打T15，简介附文档",
+      "summary": "【金山文档 | WPS云文档】 流放之路2 1.0版本 白僧 剧情开荒保姆级攻略 https://www.kdocs.cn/l/ccGrdEgCcHgJ 【金山文档 | WPS云文档】 流放之路2 1.0版本 白僧异界穷哥们构筑 https://www.kdocs.cn/l/coO6kecqaRfN",
+      "author": "Maroon的流放之路",
+      "publishedAt": "2026-12-23T19:36:07.000Z",
+      "href": "https://www.bilibili.com/video/av117837293160284",
+      "cover": "https://i0.hdslb.com/bfs/archive/e89448ab5bc1b270ade6b0aad5f5781282c01aad.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV1YkSHzoENb",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "【 流放之路2 】1.0 什么叫潜行者的伤害没有上限？新概念穿刺毒匕首！",
+      "summary": "目前来说还是爽刷 喜欢的点一波关注 后续优化了能第一时间看到",
+      "author": "健身中的铲屎官",
+      "publishedAt": "2026-12-23T18:18:15.000Z",
+      "href": "https://www.bilibili.com/video/av117836974392285",
+      "cover": "https://i2.hdslb.com/bfs/archive/4db91b9b5ca9fce3459f9f70df6023d62798c7c5.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
     {
       "id": "bilibili-BV1xcUDzsEwv",
       "platform": "bilibili",
@@ -58,32 +84,6 @@
       "publishedAt": "2026-12-23T09:15:00.000Z",
       "href": "https://www.bilibili.com/video/av117830464964647",
       "cover": "https://i2.hdslb.com/bfs/archive/a9514c7791e6d05e6af2bd2c69487e006efeda59.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1jRUUz6Ebr",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "流放之路2 抄作业别再走弯路！3个网站+国服POB保姆级教程",
-      "summary": "编年史国服链接导出POB：https://poe2db.tw/cn/account 流放2POB工具下载：https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2 萌新POB汉化工具下载：https://www.caimogu.cc/circle/449.html",
-      "author": "能喵不能猫",
-      "publishedAt": "2026-12-23T08:48:59.000Z",
-      "href": "https://www.bilibili.com/video/av117834222994579",
-      "cover": "https://i1.hdslb.com/bfs/archive/28301782c1555283fdf74160cf718138bb8798ef.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV11nUSzXEjY",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "【 流放之路2 】小号练级最快打法：9级双手剑阿格纳跟着等级涨伤害，浸血之刃接充能挥砍两个键清屏，神行靴40%移速，游荡者加经验，3小时30分通关六章",
-      "summary": "流放2 小号练级：有玩家用一把 9 级的剑，3 小时 30 分跑完六章剧情，还是脆皮的魔巫，一次都没死。 ① 武器：阿格纳（双手剑，9 级），人物每升一级冰霜伤害就跟着涨，还自带生命偷取，一路用到通关。9 级以前先双持两把赤红短刃。 ② 手法：浸血之刃冲进怪堆，进入就绪姿态，再按充能挥砍放连锁闪电。冲刺还没停就按住充能挥砍，更顺。 ③ 清怪：12 级戴「极圈」，被冰缓的怪也能碎冰，再开寒冰之捷，碎一只炸一片。22 级打首领挂冰冻印记。 ④ 赶路：神行靴 1 级就有 40% 移速；游荡者经验 +20%，每发",
-      "author": "流放小鲨",
-      "publishedAt": "2026-12-23T06:12:39.000Z",
-      "href": "https://www.bilibili.com/video/av117833937918259",
-      "cover": "https://i1.hdslb.com/bfs/archive/761ba579c300a5b117901b833a7006661db4662c.jpg",
       "query": "流放之路2 开荒",
       "source": "B 站公开搜索"
     }
