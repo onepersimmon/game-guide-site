@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:16:44.951Z",
+  "updatedAt": "2026-12-23T06:13:44.215Z",
   "source": {
     "name": "B 站公开搜索",
     "queries": [
@@ -9,6 +9,45 @@
     "bilibiliSearchUrl": "https://search.bilibili.com/all?keyword=POE2%20%E5%BC%80%E8%8D%92"
   },
   "items": [
+    {
+      "id": "bilibili-BV11nUSzXEjY",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "【 流放之路2 】小号练级最快打法：9级双手剑阿格纳跟着等级涨伤害，浸血之刃接充能挥砍两个键清屏，神行靴40%移速，游荡者加经验，3小时30分通关六章",
+      "summary": "流放2 小号练级：有玩家用一把 9 级的剑，3 小时 30 分跑完六章剧情，还是脆皮的魔巫，一次都没死。 ① 武器：阿格纳（双手剑，9 级），人物每升一级冰霜伤害就跟着涨，还自带生命偷取，一路用到通关。9 级以前先双持两把赤红短刃。 ② 手法：浸血之刃冲进怪堆，进入就绪姿态，再按充能挥砍放连锁闪电。冲刺还没停就按住充能挥砍，更顺。 ③ 清怪：12 级戴「极圈」，被冰缓的怪也能碎冰，再开寒冰之捷，碎一只炸一片。22 级打首领挂冰冻印记。 ④ 赶路：神行靴 1 级就有 40% 移速；游荡者经验 +20%，每发",
+      "author": "流放小鲨",
+      "publishedAt": "2026-12-23T06:12:39.000Z",
+      "href": "https://www.bilibili.com/video/av117833937918259",
+      "cover": "https://i1.hdslb.com/bfs/archive/761ba579c300a5b117901b833a7006661db4662c.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV1yrUUzJE57",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "流放之路2 助力萌新 开荒 之祭坛玩法篇",
+      "summary": "流放之路2助力萌新开荒之祭坛玩法篇",
+      "author": "窝是肖恩大王",
+      "publishedAt": "2026-12-23T05:47:19.000Z",
+      "href": "https://www.bilibili.com/video/av117834038517306",
+      "cover": "https://i2.hdslb.com/bfs/archive/527ace9c75cf3295bd873b93be374223bc360275.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV1XFUmztEeV",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "【 流放之路 ：降临】亚曼拉全机制｜沙暴怎么躲？正面雷霆和双武器坠击实战教学",
+      "summary": "全章节首领机制教学第 02 期，从无畏战车车顶打到沙地。正面雷霆绕到首领背后，双武器坠击躲开两处爆炸，起沙暴就进艾萨拉的金色护罩。后半段拆解巨剑裂地、剑栅电击和传送门弹幕。技能数据来自流亡2编年史，走位配原速实录和 Q 版示意。 #流放之路降临 #流放之路2 #亚曼拉 #首领机制 #新手攻略",
+      "author": "顽家萝卜毛",
+      "publishedAt": "2026-12-23T01:42:17.000Z",
+      "href": "https://www.bilibili.com/video/av117833065307568",
+      "cover": "https://i0.hdslb.com/bfs/archive/1233dfe7bd5898ced82692b6a658c5c62cadff5a.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
     {
       "id": "bilibili-BV1XhUCzDE2Q",
       "platform": "bilibili",
@@ -45,45 +84,6 @@
       "publishedAt": "2026-12-22T17:12:07.000Z",
       "href": "https://www.bilibili.com/video/av117831068818980",
       "cover": "https://i0.hdslb.com/bfs/archive/6e289c0d971b0edf15a0299f290b169ed72a0a4f.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV171UyzcEed",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "【 流放之路2 】超细节新手向-超爽决斗者轻松碾压剧情 开荒 全流程",
-      "summary": "两个技能：浴血之刃+充能打击，从头打到尾，独狼模式全程不卡官。具体细节看视频",
-      "author": "飞花满天",
-      "publishedAt": "2026-12-22T15:02:45.000Z",
-      "href": "https://www.bilibili.com/video/av117830515229767",
-      "cover": "https://i2.hdslb.com/bfs/archive/9901a5cb567ad4ecb75c4409ac015340f83eca59.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1bBUrzMEX8",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "【 流放之路2 】潜伏者地炼 法血已入 进入终极打螺丝阶段 1.0 Day10 进度报告",
-      "summary": "潜伏者跑图还是可以。",
-      "author": "相信我的叔魂",
-      "publishedAt": "2026-12-22T13:08:36.000Z",
-      "href": "https://www.bilibili.com/video/av117830078962480",
-      "cover": "https://i0.hdslb.com/bfs/archive/4ae997872dd3f2057834492f3b5901c5e6389e28.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1jPUkznEhU",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "流放之路2 这谁做的游戏卡住了求药方",
-      "summary": "退到人物界面也没有用，有没有什么办法大佬们",
-      "author": "你这个小恶魔",
-      "publishedAt": "2026-12-22T12:04:16.000Z",
-      "href": "https://www.bilibili.com/video/av117829860858144",
-      "cover": "https://i1.hdslb.com/bfs/archive/103ac9410ed23d7098cf25e3f2f08ccbc480f378.jpg",
       "query": "流放之路2 开荒",
       "source": "B 站公开搜索"
     }
