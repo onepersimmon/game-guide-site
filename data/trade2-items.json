@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:12:12.629Z",
+  "updatedAt": "2026-12-24T06:20:40.291Z",
   "source": "https://www.pathofexile.com/api/trade2/data/items",
   "result": [
     {
@@ -1709,6 +1709,9 @@
           "type": "Runeforged Gladiator Armour"
         },
         {
+          "type": "Runemastered Gladiator Armour"
+        },
+        {
           "type": "Heroic Armour"
         },
         {
@@ -2255,6 +2258,9 @@
           "type": "Featherweight Boots"
         },
         {
+          "type": "Runemastered Featherweight Boots"
+        },
+        {
           "type": "Straw Sandals"
         },
         {
@@ -2453,10 +2459,16 @@
           "type": "Runeforged Reefsteel Greaves"
         },
         {
+          "type": "Runemastered Reefsteel Greaves"
+        },
+        {
           "type": "Monument Greaves"
         },
         {
           "type": "Runeforged Monument Greaves"
+        },
+        {
+          "type": "Runemastered Monument Greaves"
         },
         {
           "type": "Totemic Greaves"
@@ -3204,6 +3216,9 @@
         },
         {
           "type": "Runeforged Destroyer Mitts"
+        },
+        {
+          "type": "Runemastered Destroyer Mitts"
         },
         {
           "type": "Ringmail Gauntlets"
@@ -4305,6 +4320,9 @@
         },
         {
           "type": "Runeforged Laminate Buckler"
+        },
+        {
+          "type": "Runemastered Laminate Buckler"
         },
         {
           "type": "Splintered Tower Shield"
@@ -5659,6 +5677,14 @@
           }
         },
         {
+          "type": "Runemastered Gladiator Armour",
+          "text": "Daresso's Defiance Runemastered Gladiator Armour",
+          "name": "Daresso's Defiance",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Braced Sabatons",
           "text": "Darkray Vectors Braced Sabatons",
           "name": "Darkray Vectors",
@@ -6646,6 +6672,14 @@
           }
         },
         {
+          "type": "Runemastered Monument Greaves",
+          "text": "Kaom's Roots Runemastered Monument Greaves",
+          "name": "Kaom's Roots",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Spiritbone Crown",
           "text": "Keeper of the Arc Spiritbone Crown",
           "name": "Keeper of the Arc",
@@ -7490,6 +7524,14 @@
           }
         },
         {
+          "type": "Runemastered Featherweight Boots",
+          "text": "Seven-League Step Runemastered Featherweight Boots",
+          "name": "Seven-League Step",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Aged Cuffs",
           "text": "Shackles of the Wretched Aged Cuffs",
           "name": "Shackles of the Wretched",
@@ -7676,6 +7718,14 @@
         {
           "type": "Laminate Buckler",
           "text": "Stalwart Ode Laminate Buckler",
+          "name": "Stalwart Ode",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Runemastered Laminate Buckler",
+          "text": "Stalwart Ode Runemastered Laminate Buckler",
           "name": "Stalwart Ode",
           "flags": {
             "unique": true
@@ -7876,6 +7926,14 @@
         {
           "type": "Destroyer Mitts",
           "text": "The Celestial Brace Destroyer Mitts",
+          "name": "The Celestial Brace",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Runemastered Destroyer Mitts",
+          "text": "The Celestial Brace Runemastered Destroyer Mitts",
           "name": "The Celestial Brace",
           "flags": {
             "unique": true
@@ -8299,6 +8357,14 @@
           }
         },
         {
+          "type": "Runemastered Leather Vest",
+          "text": "The Wanderer Runemastered Leather Vest",
+          "name": "The Wanderer",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Woven Focus",
           "text": "Threaded Light Woven Focus",
           "name": "Threaded Light",
@@ -8381,6 +8447,14 @@
         {
           "type": "Reefsteel Greaves",
           "text": "Torchoak Step Reefsteel Greaves",
+          "name": "Torchoak Step",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Runemastered Reefsteel Greaves",
+          "text": "Torchoak Step Runemastered Reefsteel Greaves",
           "name": "Torchoak Step",
           "flags": {
             "unique": true
@@ -8879,6 +8953,12 @@
         },
         {
           "type": "Breach Splinter"
+        },
+        {
+          "type": "Bloodbound Essence"
+        },
+        {
+          "type": "Essence of the Sanguar"
         },
         {
           "type": "Vaal Orb"
@@ -16484,14 +16564,6 @@
           }
         },
         {
-          "type": "Simple Dagger",
-          "text": "INCOMPLETE Simple Dagger",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
           "type": "Bearded Axe",
           "text": "INCOMPLETE Bearded Axe",
           "name": "INCOMPLETE",
@@ -16500,8 +16572,8 @@
           }
         },
         {
-          "type": "Chain Flail",
-          "text": "INCOMPLETE Chain Flail",
+          "type": "Simple Dagger",
+          "text": "INCOMPLETE Simple Dagger",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16510,6 +16582,14 @@
         {
           "type": "Holy Flail",
           "text": "INCOMPLETE Holy Flail",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Chain Flail",
+          "text": "INCOMPLETE Chain Flail",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16942,16 +17022,16 @@
           }
         },
         {
-          "type": "Runemastered Runic Fork",
-          "text": "Runeseeker's Call Runemastered Runic Fork",
+          "type": "Runic Fork",
+          "text": "Runeseeker's Call Runic Fork",
           "name": "Runeseeker's Call",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runic Fork",
-          "text": "Runeseeker's Call Runic Fork",
+          "type": "Runemastered Runic Fork",
+          "text": "Runeseeker's Call Runemastered Runic Fork",
           "name": "Runeseeker's Call",
           "flags": {
             "unique": true
