@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:20:40.291Z",
+  "updatedAt": "2026-12-24T18:54:53.487Z",
   "source": "https://www.pathofexile.com/api/trade2/data/items",
   "result": [
     {
@@ -3650,6 +3650,9 @@
           "type": "Runeforged Shaded Mask"
         },
         {
+          "type": "Runemastered Shaded Mask"
+        },
+        {
           "type": "Death Mask"
         },
         {
@@ -6159,6 +6162,14 @@
         {
           "type": "Shaded Mask",
           "text": "Fidelio Shaded Mask",
+          "name": "Fidelio",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Runemastered Shaded Mask",
+          "text": "Fidelio Runemastered Shaded Mask",
           "name": "Fidelio",
           "flags": {
             "unique": true
@@ -16027,16 +16038,16 @@
           }
         },
         {
-          "type": "Runemastered Studded Greatclub",
-          "text": "Brain Rattler Runemastered Studded Greatclub",
+          "type": "Runeforged Studded Greatclub",
+          "text": "Brain Rattler Runeforged Studded Greatclub",
           "name": "Brain Rattler",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runeforged Studded Greatclub",
-          "text": "Brain Rattler Runeforged Studded Greatclub",
+          "type": "Runemastered Studded Greatclub",
+          "text": "Brain Rattler Runemastered Studded Greatclub",
           "name": "Brain Rattler",
           "flags": {
             "unique": true
@@ -16580,14 +16591,6 @@
           }
         },
         {
-          "type": "Holy Flail",
-          "text": "INCOMPLETE Holy Flail",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
           "type": "Chain Flail",
           "text": "INCOMPLETE Chain Flail",
           "name": "INCOMPLETE",
@@ -16596,8 +16599,8 @@
           }
         },
         {
-          "type": "Broadsword",
-          "text": "INCOMPLETE Broadsword",
+          "type": "Holy Flail",
+          "text": "INCOMPLETE Holy Flail",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16606,6 +16609,14 @@
         {
           "type": "Splitting Greataxe",
           "text": "INCOMPLETE Splitting Greataxe",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Broadsword",
+          "text": "INCOMPLETE Broadsword",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
