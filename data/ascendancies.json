@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:54:52.296Z",
+  "updatedAt": "2026-12-25T06:23:30.009Z",
   "source": {
     "name": "流亡2编年史 / PoE2DB",
     "url": "https://poe2db.tw/cn/Ascendancy_class"
@@ -1552,7 +1552,7 @@
           "notables": [
             {
               "name": "纠缠实相",
-              "effect": "已配置的钥石天赋的中等范围内的非钥石天赋无需连接到你的天赋树即可配置",
+              "effect": "位于已配置的基石天赋极大范围内的非基石天赋，无需与天赋树相连即可配置",
               "sourceUrl": "https://poe2db.tw/cn/Entwined_Realities",
               "localized": {
                 "en": {
