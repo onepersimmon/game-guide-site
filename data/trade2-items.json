@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T13:24:42.832Z",
+  "updatedAt": "2026-12-26T22:00:14.579Z",
   "source": "https://www.pathofexile.com/api/trade2/data/items",
   "result": [
     {
@@ -16583,6 +16583,14 @@
           }
         },
         {
+          "type": "Splitting Greataxe",
+          "text": "INCOMPLETE Splitting Greataxe",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Simple Dagger",
           "text": "INCOMPLETE Simple Dagger",
           "name": "INCOMPLETE",
@@ -16599,8 +16607,8 @@
           }
         },
         {
-          "type": "Splitting Greataxe",
-          "text": "INCOMPLETE Splitting Greataxe",
+          "type": "Splintered Flail",
+          "text": "INCOMPLETE Splintered Flail",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16633,14 +16641,6 @@
         {
           "type": "Arched Greataxe",
           "text": "INCOMPLETE Arched Greataxe",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Splintered Flail",
-          "text": "INCOMPLETE Splintered Flail",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
