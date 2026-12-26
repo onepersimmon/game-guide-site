@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:48:42.365Z",
+  "updatedAt": "2026-12-26T06:10:25.829Z",
   "source": "https://www.pathofexile.com/api/trade2/data/items",
   "result": [
     {
@@ -16535,6 +16535,14 @@
           }
         },
         {
+          "type": "Hook Axe",
+          "text": "INCOMPLETE Hook Axe",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Light Halberd",
           "text": "INCOMPLETE Light Halberd",
           "name": "INCOMPLETE",
@@ -16545,14 +16553,6 @@
         {
           "type": "Rippled Longsword",
           "text": "INCOMPLETE Rippled Longsword",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Hook Axe",
-          "text": "INCOMPLETE Hook Axe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16599,16 +16599,16 @@
           }
         },
         {
-          "type": "Holy Flail",
-          "text": "INCOMPLETE Holy Flail",
+          "type": "Splitting Greataxe",
+          "text": "INCOMPLETE Splitting Greataxe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Splitting Greataxe",
-          "text": "INCOMPLETE Splitting Greataxe",
+          "type": "Holy Flail",
+          "text": "INCOMPLETE Holy Flail",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16985,16 +16985,16 @@
           }
         },
         {
-          "type": "Runeforged Tense Crossbow",
-          "text": "Rampart Raptor Runeforged Tense Crossbow",
+          "type": "Runemastered Tense Crossbow",
+          "text": "Rampart Raptor Runemastered Tense Crossbow",
           "name": "Rampart Raptor",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runemastered Tense Crossbow",
-          "text": "Rampart Raptor Runemastered Tense Crossbow",
+          "type": "Runeforged Tense Crossbow",
+          "text": "Rampart Raptor Runeforged Tense Crossbow",
           "name": "Rampart Raptor",
           "flags": {
             "unique": true

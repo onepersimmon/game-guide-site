@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:48:46.383Z",
+  "updatedAt": "2026-12-26T06:10:30.689Z",
   "source": {
     "name": "B 站公开搜索",
     "queries": [
@@ -9,6 +9,45 @@
     "bilibiliSearchUrl": "https://search.bilibili.com/all?keyword=POE2%20%E5%BC%80%E8%8D%92"
   },
   "items": [
+    {
+      "id": "bilibili-BV1EoSVzLER5",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "【 流放之路2 】小号三小时通关：毁面者空手打到28级，换雷鸣步伐配稳步法印一路跳到第六章，+2单手锤怎么搜、国服多少钱一次讲清，全职业通用",
+      "summary": "流放2 小号练级最快的办法之一：有玩家 2 小时 53 分打完六章剧情，不认路的也只用了不到四小时，什么职业都能照着练。 ① 1~28 级：手套戴毁面者（1 级），两只手都空着，一个轰动猛击从头砸到尾；力量越高越疼，每打死一个剧情首领伤害再涨一截。衣服穿艾米兰的兜裙，自带断头台，打首领先放一个。记得在设置里关掉自动装备。 ② 28 级（第二章最后的首领之前）：换雷鸣步伐 + 稳步法印，技能改成跃击，落地就炸一圈，奔跑过还多炸一次；头盔用惊险刺激（27 级，自带猛攻）。 ③ 锤子：双持单手锤，只看「所有近战",
+      "author": "流放小鲨",
+      "publishedAt": "2026-12-26T04:15:36.000Z",
+      "href": "https://www.bilibili.com/video/av117850664606043",
+      "cover": "https://i2.hdslb.com/bfs/archive/55e2fb2876d1c193b550d70f58f750dd90a12cc6.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV1caSGzCEFg",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "POE 2流放之路2 降临丨1.0赛季丨冰法元素解放COA彗星BD丨异界毕业攻略丨千万秒伤丨BOSS秒杀丨刷图&amp;攻坚全能丨风暴编织者丨魔巫 女术士丨国际服通用丨",
+      "summary": "分享思路玩法，希望能帮到大家！ 元素解放补足了最后一个碎片（生存） 务必结合我上个视频一起食用，此视频是对于我毕业配装的优化与调整→视频攻略：BV14sUhzTEiP 极大增加生存面，大量提高刷图效率。稍微降低BOSS击杀速度。 如果喜欢的话就给个一键三连吧ღ( ´･ᴗ･` )比心。谢谢大家！ 暗黑核BD链接：https://www.d2core.com/poe2/planner?bd=26Ds 适配国际服。",
+      "author": "鳳華",
+      "publishedAt": "2026-12-25T21:58:26.000Z",
+      "href": "https://www.bilibili.com/video/av117849171431925",
+      "cover": "https://i1.hdslb.com/bfs/archive/b1d273a36a38b6e63cbd3c705c8b4756004efa5e.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV17eSgzeEmB",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "【 流放之路2 ：降临】骨矛穿刺BD：谁说潜行者只能猴戏？暗影潜行者超轮椅刷图，危害真正的玩法！！",
+      "summary": "顶级思路！一个技能刷图：骨矛施加穿刺，飞镖陷阱自动提取，灵体爆炸清掉整片怪群。 版本：流放之路2：降临 1.0 职业/升华：暗影×潜行者 BD：骨矛穿刺（原创） 图文版：https://www.bilibili.com/opus/1285783204071997473 完整教程：https://my.feishu.cn/docx/Z2Gedw5laoWVUPxGK9HcsQGXn4b ٩(•̤̀ᵕ•̤́๑) 伤害数字为模型计算结果。配音和部分画面由 AI 生成。",
+      "author": "黄大帅x",
+      "publishedAt": "2026-12-25T18:19:49.000Z",
+      "href": "https://www.bilibili.com/video/av117848315859382",
+      "cover": "https://i0.hdslb.com/bfs/archive/def9d9a62ab71930ebf68808744076399002df22.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
     {
       "id": "bilibili-BV16KS3zrEWj",
       "platform": "bilibili",
@@ -45,45 +84,6 @@
       "publishedAt": "2026-12-25T13:56:53.000Z",
       "href": "https://www.bilibili.com/video/av117847292450326",
       "cover": "https://i1.hdslb.com/bfs/archive/f4b7b6acdcd73b20ffdfda0b6b086468b60be30e.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1Y7SuzxEEc",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "【 流放2 】 开荒 之神雷霆大跳，最离谱的 开荒 BD，低成本一路蹦穿剧情！",
-      "summary": "个视频教会你雷霆大跳，全程只需要一个技能跳跳跳，既能赶路，又能秒怪！更离谱的是这套BD只需要在28级穿上鞋子，配上几件低等级装备，就能让你从第二章一路碾压到第六章！全程不需要换装备！",
-      "author": "爱游戏的倔强",
-      "publishedAt": "2026-12-25T12:31:58.000Z",
-      "href": "https://www.bilibili.com/video/av117846940059894",
-      "cover": "https://i2.hdslb.com/bfs/archive/74bf4c7179e94b55645336aba4570f7070fca706.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1DPSMzjEcx",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "【 流放2 】ronarray：[ 流放之路2 ] 旋风斩大胜利！——猛攻 +20% 伤害——决斗者剑术大师构筑—— 流放之路2 1.0--中配",
-      "summary": "原视频：https://www.youtube.com/watch?v=RmW8jIbZ2VY 原上传时间：2026/12/25 04:41 流放之路2 1.0 武器大师决斗者剑系旋风斩构筑 ⚡文字版攻略 - https://mobalytics.gg/poe-2/builds/cyclone-duelist-build-leveling-starter ⚡https://www.twitch.tv/ronarray - 看我直播。 ⚡https://discord.gg/xDQVEQahMT -",
-      "author": "刷子成精了",
-      "publishedAt": "2026-12-25T06:52:29.000Z",
-      "href": "https://www.bilibili.com/video/av117845598017580",
-      "cover": "https://i2.hdslb.com/bfs/archive/d690f47c5b148db3f2746c685156031ae63b4de0.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1nyS8zbEMD",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "【 流放2 】蓝黄装 开荒 怎么挑 流放之路2 蓝黄装筛选， 开荒 稀有装备留不留看这四步",
-      "summary": "",
-      "author": "不瞌睡狸",
-      "publishedAt": "2026-12-25T02:00:00.000Z",
-      "href": "https://www.bilibili.com/video/av117842108357594",
-      "cover": "https://i2.hdslb.com/bfs/archive/933249535890c20395ccdc92655b37e5e85ff340.jpg",
       "query": "流放之路2 开荒",
       "source": "B 站公开搜索"
     }
