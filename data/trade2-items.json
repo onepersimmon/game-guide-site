@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:35:32.276Z",
+  "updatedAt": "2026-12-27T22:26:36.559Z",
   "source": "https://www.pathofexile.com/api/trade2/data/items",
   "result": [
     {
@@ -16519,16 +16519,16 @@
           }
         },
         {
-          "type": "Charred Shortsword",
-          "text": "INCOMPLETE Charred Shortsword",
+          "type": "Hook Axe",
+          "text": "INCOMPLETE Hook Axe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Hook Axe",
-          "text": "INCOMPLETE Hook Axe",
+          "type": "Charred Shortsword",
+          "text": "INCOMPLETE Charred Shortsword",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16567,8 +16567,8 @@
           }
         },
         {
-          "type": "Ritual Sword",
-          "text": "INCOMPLETE Ritual Sword",
+          "type": "Chain Flail",
+          "text": "INCOMPLETE Chain Flail",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16577,6 +16577,14 @@
         {
           "type": "Bearded Axe",
           "text": "INCOMPLETE Bearded Axe",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Ritual Sword",
+          "text": "INCOMPLETE Ritual Sword",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16593,14 +16601,6 @@
         {
           "type": "Simple Dagger",
           "text": "INCOMPLETE Simple Dagger",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Chain Flail",
-          "text": "INCOMPLETE Chain Flail",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -17033,16 +17033,16 @@
           }
         },
         {
-          "type": "Runic Fork",
-          "text": "Runeseeker's Call Runic Fork",
+          "type": "Runemastered Runic Fork",
+          "text": "Runeseeker's Call Runemastered Runic Fork",
           "name": "Runeseeker's Call",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runemastered Runic Fork",
-          "text": "Runeseeker's Call Runemastered Runic Fork",
+          "type": "Runic Fork",
+          "text": "Runeseeker's Call Runic Fork",
           "name": "Runeseeker's Call",
           "flags": {
             "unique": true

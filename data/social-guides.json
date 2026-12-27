@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:35:37.622Z",
+  "updatedAt": "2026-12-27T22:26:40.618Z",
   "source": {
     "name": "B 站公开搜索",
     "queries": [
@@ -10,6 +10,71 @@
   },
   "items": [
     {
+      "id": "bilibili-BV1mk2JzMEkA",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "【 流放之路2 】新手 开荒 怎么玩？五分钟让你懂！",
+      "summary": "https://www.youtube.com/watch?v=IreanelSECw 从开荒到毕业一条龙！全流派打造！皮肤！随时安排！效率直接拉满！",
+      "author": "超新星暗黑四",
+      "publishedAt": "2026-12-27T19:06:14.000Z",
+      "href": "https://www.bilibili.com/video/av117859824963438",
+      "cover": "https://i1.hdslb.com/bfs/archive/39d199a223626eca699ed3badc6a2ffdde02c0a6.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV1FF2nzoE5e",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "暗镜 1.2.0 流放之路开荒 神器 查价 翻译 行情 指南 国服国际服 多语言支持",
+      "summary": "【原创首发】流放2查价器 使用教程 问题解答 爆肝爆更中。。。 求个一键三连，私信或评论自动发送下载，感谢支持！ 踩蘑菇专题：https://www.caimogu.cc/post/2273197.html 📦1.2.0（2026/12/28） • 🧭 新增开荒指南，章节、路线、区域、进度贴心指引 • 🌐 暗镜互译升级，官方市集、忍者网等PoE网站都支持 • ⚡ 查价统一编排，多种方式优化，查价更快更稳 • 🔢 修复千分位数字解析，数值计算更准确 • 🎯 物品解析识别优化，筛选更精准 • 📦",
+      "author": "Alan狗哥",
+      "publishedAt": "2026-12-27T18:14:37.000Z",
+      "href": "https://www.bilibili.com/video/av117859623698558",
+      "cover": "https://i1.hdslb.com/bfs/archive/21a670fe080760293720b88c535ad7b022b5169d.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV1282nzKEJW",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "【熟肉】1400小时全职业通关后，我给 流放之路2 的开局建议 - P4wnyhof xwplNBvzNl0",
+      "summary": "https://www.youtube.com/watch?v=xwplNBvzNl0 原视频：Choosing a PoE 2 Class You Won&#x27;t Regret 原作者：P4wnyhof 发布日期：2026-11-23 视频链接：https://www.youtube.com/watch?v=xwplNBvzNl0 00:00 PoE 2 全职业选择总览 基于1400小时经验，逐一分析十种职业的玩法与推荐升阶，帮助玩家在12月11日版本前做出选择；数值改动不影响职业核心玩法。 00:31",
+      "author": "英文白斑马",
+      "publishedAt": "2026-12-27T17:17:30.000Z",
+      "href": "https://www.bilibili.com/video/av117859372047074",
+      "cover": "https://i1.hdslb.com/bfs/archive/3f1264f6d7c782510d9903da9e73d6d2b1b82610.png",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV1ms2nzzEgv",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "【中配】1400小时全职业通关后，我给 流放之路2 的开局建议 - P4wnyhof xwplNBvzNl0",
+      "summary": "https://www.youtube.com/watch?v=xwplNBvzNl0 原视频：Choosing a PoE 2 Class You Won&#x27;t Regret 原作者：P4wnyhof 发布日期：2026-11-23 视频链接：https://www.youtube.com/watch?v=xwplNBvzNl0 ✨ 想看英文原声？请关注 @英文白斑马 00:00 PoE 2 全职业选择总览 基于1400小时经验，逐一分析十种职业的玩法与推荐升阶，帮助玩家在12月11日版本前做出选择；",
+      "author": "黑纹白斑马",
+      "publishedAt": "2026-12-27T17:11:39.000Z",
+      "href": "https://www.bilibili.com/video/av117859355265493",
+      "cover": "https://i1.hdslb.com/bfs/archive/3f1264f6d7c782510d9903da9e73d6d2b1b82610.png",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV1ri2EzWE8W",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "【 流放之路2 】暗影毒爆BD，超低造价，从 开荒 到终局，一键输出，懒人专用！",
+      "summary": "上班族，还在开荒阶段，不过输出面已经不愁了，生存面还需要优化，这套BD，低造价性价比很高，分享给大家！",
+      "author": "风花雪月老张",
+      "publishedAt": "2026-12-27T14:13:27.000Z",
+      "href": "https://www.bilibili.com/video/av117858667403850",
+      "cover": "https://i2.hdslb.com/bfs/archive/8a563c40137f6ab7ede1973d3ec001c8ba6fbbfa.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
       "id": "bilibili-BV1Kc27zbEEs",
       "platform": "bilibili",
       "platformLabel": "B 站",
@@ -19,71 +84,6 @@
       "publishedAt": "2026-12-27T09:47:56.000Z",
       "href": "https://www.bilibili.com/video/av117857627146895",
       "cover": "https://i0.hdslb.com/bfs/archive/aec3b85caf682738791dbfaaa858d1ec3b88faa2.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1jB25ziEgK",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "流放之路2 -多尼亚尼异界第4天赋点-禁锢之怒",
-      "summary": "",
-      "author": "_0079_",
-      "publishedAt": "2026-12-27T07:18:05.000Z",
-      "href": "https://www.bilibili.com/video/av117857039947913",
-      "cover": "https://i2.hdslb.com/bfs/archive/ad2b9c9df2ff1f2e893bf6161fe386b20c70c95b.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1jq25zTEdm",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "【 流放2 】终局玩法异界基础讲解， 开荒 路线推荐，系统介绍",
-      "summary": "希望对你有所帮助",
-      "author": "UnclePo",
-      "publishedAt": "2026-12-27T07:07:38.000Z",
-      "href": "https://www.bilibili.com/video/av117856989616601",
-      "cover": "https://i1.hdslb.com/bfs/archive/6e912c9c8b6b307d17e4ac58266490e5a108053e.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1B3SnzFEYL",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "【 流放2 】1.0赛季骑士侍从怒火三增伤体系 |攻速| |伤害| |点伤| 三增伤大哥低造价，附带5000字 开荒 到毕业超详细文档！",
-      "summary": "先祖召唤卡死BUG不修复 这样搭配技能清图效率 堪比你带了先祖召唤一样 文档获取： 长按点赞三连+关注我(私信那自动发)",
-      "author": "喵神Meow",
-      "publishedAt": "2026-12-26T14:13:54.000Z",
-      "href": "https://www.bilibili.com/video/av117853013481064",
-      "cover": "https://i2.hdslb.com/bfs/archive/8657256bb3e134189f776fa69755c0ad837ff8e6.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV14DSJzCEcX",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "【 流放之路2 ，1.0正式版】超细节新手向-秒杀boss爆炸清图，新职业暗影剧情 开荒 全流程",
-      "summary": "首先不推荐用暗影本职业技能开荒，本视频使用的是永冻弩箭+分裂弹药，也就是俗称的冰喷，优点是boss基本都是秒杀，清图因为都是冻结爆炸所以安全性很强；缺点是因为锁定了武器2来优化手感，所以不能用狼扑赶路导致通关时间略长。同时要适应驽那特别的手感。暗影，武僧，游侠的天赋位置和驽很合，都很适合用这一套开荒",
-      "author": "飞花满天",
-      "publishedAt": "2026-12-26T14:06:21.000Z",
-      "href": "https://www.bilibili.com/video/av117852895970382",
-      "cover": "https://i0.hdslb.com/bfs/archive/e8394b15d20ff4785f60afbef4ce74a91f03bab7.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1eeS7z2EKE",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "流放之路2 低价死亡终结流 侍从大哥 太强了！",
-      "summary": "https://www.caimogu.cc/circle/468.html 玩国际服的可以去蘑菇下补丁。 关注——自取 【腾讯文档】流放之路2 低价死亡终结流 侍从 https://docs.qq.com/doc/DSmNpQk5remFzRm5B",
-      "author": "屑拉毗",
-      "publishedAt": "2026-12-26T12:05:04.000Z",
-      "href": "https://www.bilibili.com/video/av117852510100241",
-      "cover": "https://i1.hdslb.com/bfs/archive/e641eea3ea9f45a280e50ce0d9727f3d37650be9.jpg",
       "query": "流放之路2 开荒",
       "source": "B 站公开搜索"
     }
