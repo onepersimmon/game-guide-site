@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:57:49.216Z",
+  "updatedAt": "2026-12-27T13:35:32.276Z",
   "source": "https://www.pathofexile.com/api/trade2/data/items",
   "result": [
     {
@@ -16527,16 +16527,16 @@
           }
         },
         {
-          "type": "Skinning Knife",
-          "text": "INCOMPLETE Skinning Knife",
+          "type": "Hook Axe",
+          "text": "INCOMPLETE Hook Axe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Hook Axe",
-          "text": "INCOMPLETE Hook Axe",
+          "type": "Skinning Knife",
+          "text": "INCOMPLETE Skinning Knife",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -17033,16 +17033,16 @@
           }
         },
         {
-          "type": "Runemastered Runic Fork",
-          "text": "Runeseeker's Call Runemastered Runic Fork",
+          "type": "Runic Fork",
+          "text": "Runeseeker's Call Runic Fork",
           "name": "Runeseeker's Call",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runic Fork",
-          "text": "Runeseeker's Call Runic Fork",
+          "type": "Runemastered Runic Fork",
+          "text": "Runeseeker's Call Runemastered Runic Fork",
           "name": "Runeseeker's Call",
           "flags": {
             "unique": true
