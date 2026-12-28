@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T22:26:36.559Z",
+  "updatedAt": "2026-12-28T06:54:21.444Z",
   "source": "https://www.pathofexile.com/api/trade2/data/items",
   "result": [
     {
@@ -16583,16 +16583,16 @@
           }
         },
         {
-          "type": "Ritual Sword",
-          "text": "INCOMPLETE Ritual Sword",
+          "type": "Splitting Greataxe",
+          "text": "INCOMPLETE Splitting Greataxe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Splitting Greataxe",
-          "text": "INCOMPLETE Splitting Greataxe",
+          "type": "Ritual Sword",
+          "text": "INCOMPLETE Ritual Sword",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
