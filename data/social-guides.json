@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:54:27.155Z",
+  "updatedAt": "2026-12-28T22:40:23.265Z",
   "source": {
     "name": "B 站公开搜索",
     "queries": [
@@ -9,6 +9,71 @@
     "bilibiliSearchUrl": "https://search.bilibili.com/all?keyword=POE2%20%E5%BC%80%E8%8D%92"
   },
   "items": [
+    {
+      "id": "bilibili-BV1FW2czzEZB",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "【 流放之路2 】1.0 新概念穿刺毒匕首第二期 真是机机又制制啊",
+      "summary": "文档 https://my.feishu.cn/wiki/WiQsw79hGiRPx0kmwRwc5eqZn2d?from=from_copylink 进来就是有缘 点一波关注 以后有好玩的就又能看到了",
+      "author": "健身中的铲屎官",
+      "publishedAt": "2026-12-28T19:52:32.000Z",
+      "href": "https://www.bilibili.com/video/av117865663498190",
+      "cover": "https://i1.hdslb.com/bfs/archive/3817bf630783698e766e94c390b666d820136db4.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV1Lu1ZzHE4c",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "流放之路2 降临，4小时光速剧情，仅需一双暗金鞋",
+      "summary": "流放群1：422051492 流放群2：622983794 修造/1对1教学：suxinxinkf",
+      "author": "言夙心",
+      "publishedAt": "2026-12-28T10:39:49.000Z",
+      "href": "https://www.bilibili.com/video/av117863499175938",
+      "cover": "https://i1.hdslb.com/bfs/archive/a96bf4c98ec2d020d6436d4b95e2f973c97a0915.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV11a2pzkEzg",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "流放之路2 最佳 开荒 顺序 剧情奖励清单。一图流在最后一张， 开荒 、回坑、练小号、按顺序照着图找就行，漏掉的奖励回头补很麻烦。# 流放之路 降临 # 流放之路2 #魔镜计划",
+      "summary": "一图流文档在粉丝群群公告自取，还有想看的 BD、开荒攻略，关注私信“文档”自动发",
+      "author": "短裤游戏",
+      "publishedAt": "2026-12-28T05:43:36.000Z",
+      "href": "https://www.bilibili.com/video/av117862324833013",
+      "cover": "https://i1.hdslb.com/bfs/archive/496cb04311ad6adebd3554b5b28abef5bde74e29.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV14a2pzkEVA",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "流放之路 2 ：8 套最省钱的 BD 玩法",
+      "summary": "8 套 BD 详细攻略见 https://peiran1988.com 进站搜流派名，按角色进度查看装备、技能宝石和天赋。 想让侍从替你冲进怪堆，还是自己抡起武器，一路转过去？这期用 5 分半看完《流放之路 2》的 8 套 BD，先看手感，再挑一套想练的。 玩黏油榴弹，钱只够换一把弩，先换哪把？优先换铺油的那把，另一把能稳定点火就行。玩中毒潜行者，「懦夫之遗」也可以晚点再买。 本期参考国际服「瓦尔克拉斯征服者」1.0 赛季。国服实际花费取决于配装阶段和市集行情。",
+      "author": "培然同学",
+      "publishedAt": "2026-12-28T05:40:19.000Z",
+      "href": "https://www.bilibili.com/video/av117862324772654",
+      "cover": "https://i1.hdslb.com/bfs/archive/39651da2676053ce343a1b264c0a5e2cc6b183d0.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV1uK2WzJE5M",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "【 流放之路2 ，1.0正式版】超细节新手向-boss一击必杀，群怪冰封，14级启动的冰射游侠剧情 开荒 全流程",
+      "summary": "冰霜射击+狙击的组合一直是开荒强力流派，而版本更新后冰射变成14级即可启动，大大降低了开荒难度",
+      "author": "飞花满天",
+      "publishedAt": "2026-12-28T05:05:55.000Z",
+      "href": "https://www.bilibili.com/video/av117862156994731",
+      "cover": "https://i1.hdslb.com/bfs/archive/c2e437400e793929880f347e0072856263270825.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
     {
       "id": "bilibili-BV1mk2JzMEkA",
       "platform": "bilibili",
@@ -21,78 +86,7 @@
       "cover": "https://i1.hdslb.com/bfs/archive/39d199a223626eca699ed3badc6a2ffdde02c0a6.jpg",
       "query": "流放之路2 开荒",
       "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1FF2nzoE5e",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "暗镜 1.2.0 流放之路开荒 神器 查价 翻译 行情 指南 国服国际服 多语言支持",
-      "summary": "【原创首发】流放2查价器 使用教程 问题解答 爆肝爆更中。。。 求个一键三连，私信或评论自动发送下载，感谢支持！ 踩蘑菇专题：https://www.caimogu.cc/post/2273197.html 📦1.2.0（2026/12/28） • 🧭 新增开荒指南，章节、路线、区域、进度贴心指引 • 🌐 暗镜互译升级，官方市集、忍者网等PoE网站都支持 • ⚡ 查价统一编排，多种方式优化，查价更快更稳 • 🔢 修复千分位数字解析，数值计算更准确 • 🎯 物品解析识别优化，筛选更精准 • 📦",
-      "author": "Alan狗哥",
-      "publishedAt": "2026-12-27T18:14:37.000Z",
-      "href": "https://www.bilibili.com/video/av117859623698558",
-      "cover": "https://i1.hdslb.com/bfs/archive/21a670fe080760293720b88c535ad7b022b5169d.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1282nzKEJW",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "【熟肉】1400小时全职业通关后，我给 流放之路2 的开局建议 - P4wnyhof xwplNBvzNl0",
-      "summary": "https://www.youtube.com/watch?v=xwplNBvzNl0 原视频：Choosing a PoE 2 Class You Won&#x27;t Regret 原作者：P4wnyhof 发布日期：2026-11-23 视频链接：https://www.youtube.com/watch?v=xwplNBvzNl0 00:00 PoE 2 全职业选择总览 基于1400小时经验，逐一分析十种职业的玩法与推荐升阶，帮助玩家在12月11日版本前做出选择；数值改动不影响职业核心玩法。 00:31",
-      "author": "英文白斑马",
-      "publishedAt": "2026-12-27T17:17:30.000Z",
-      "href": "https://www.bilibili.com/video/av117859372047074",
-      "cover": "https://i1.hdslb.com/bfs/archive/3f1264f6d7c782510d9903da9e73d6d2b1b82610.png",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1ms2nzzEgv",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "【中配】1400小时全职业通关后，我给 流放之路2 的开局建议 - P4wnyhof xwplNBvzNl0",
-      "summary": "https://www.youtube.com/watch?v=xwplNBvzNl0 原视频：Choosing a PoE 2 Class You Won&#x27;t Regret 原作者：P4wnyhof 发布日期：2026-11-23 视频链接：https://www.youtube.com/watch?v=xwplNBvzNl0 ✨ 想看英文原声？请关注 @英文白斑马 00:00 PoE 2 全职业选择总览 基于1400小时经验，逐一分析十种职业的玩法与推荐升阶，帮助玩家在12月11日版本前做出选择；",
-      "author": "黑纹白斑马",
-      "publishedAt": "2026-12-27T17:11:39.000Z",
-      "href": "https://www.bilibili.com/video/av117859355265493",
-      "cover": "https://i1.hdslb.com/bfs/archive/3f1264f6d7c782510d9903da9e73d6d2b1b82610.png",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1ri2EzWE8W",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "【 流放之路2 】暗影毒爆BD，超低造价，从 开荒 到终局，一键输出，懒人专用！",
-      "summary": "上班族，还在开荒阶段，不过输出面已经不愁了，生存面还需要优化，这套BD，低造价性价比很高，分享给大家！",
-      "author": "风花雪月老张",
-      "publishedAt": "2026-12-27T14:13:27.000Z",
-      "href": "https://www.bilibili.com/video/av117858667403850",
-      "cover": "https://i2.hdslb.com/bfs/archive/8a563c40137f6ab7ede1973d3ec001c8ba6fbbfa.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1Kc27zbEEs",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "【 流放之路2 】全职业最强小号过剧情攻略，雷霆大跳4小时无脑过剧情，附带市集链接及过渡方案",
-      "summary": "【我的个人攻略站（放学别走ha）】 https://4mpjptr214bbf.doubao.link/app/app_17meb0tqkve 全职业最强小号过剧情攻略，雷霆大跳4小时无脑过剧情，附带市集链接及过渡方案 28 级换上雷鸣步伐直接起飞，一路「跃击 → 雷霆冲击」无脑跳过去，3~4 小时跑完全部剧情，全职业通用。低配 5D 起步，整套造价 10D 内。 流放之路2 流放之路降临 流放之路 国服 新赛季 瓦尔克拉斯征服者 开荒 练小号 过剧情 速通 逃课 小号过剧情 雷霆大跳 跃击 雷霆冲击",
-      "author": "放学别走ha",
-      "publishedAt": "2026-12-27T09:47:56.000Z",
-      "href": "https://www.bilibili.com/video/av117857627146895",
-      "cover": "https://i0.hdslb.com/bfs/archive/aec3b85caf682738791dbfaaa858d1ec3b88faa2.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
     }
   ],
-  "errors": [
-    {
-      "platform": "bilibili",
-      "message": "412 Precondition Failed",
-      "at": "2026-12-28T06:54:27.155Z"
-    }
-  ]
+  "errors": []
 }
