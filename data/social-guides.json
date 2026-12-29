@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:40:23.265Z",
+  "updatedAt": "2026-12-29T07:21:38.123Z",
   "source": {
     "name": "B 站公开搜索",
     "queries": [
@@ -9,6 +9,32 @@
     "bilibiliSearchUrl": "https://search.bilibili.com/all?keyword=POE2%20%E5%BC%80%E8%8D%92"
   },
   "items": [
+    {
+      "id": "bilibili-BV1oP2Tz1Ebs",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "流放之路2 降临-萨满巨狼召唤 开荒 最强流派",
+      "summary": "",
+      "author": "灵魂漫步召唤",
+      "publishedAt": "2026-12-29T06:29:35.000Z",
+      "href": "https://www.bilibili.com/video/av117868180017463",
+      "cover": "https://i1.hdslb.com/bfs/archive/211220b701ec93bb41d5298ae58b91779336b117.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV1FsSJzaESh",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "《 流放之路2 》国服新手入门｜22分钟，从选职业到第一张异界图",
+      "summary": "明明满蓝，装上「活力」，技能怎么就灭了？捡到一双加生命、加火抗的蓝鞋，想再加一条属性，该用富豪石还是点金石？ 这期按《流放之路：降临》国服 1.0 正式版，带你从选职业、设键位开始，学会搭配技能宝石、点天赋、挑装备，完成第一次升华，再用引路石打开第一张异界图。 全片分成 21 章，卡在哪儿就跳到哪儿。06:30 去拿第一笔 30 点精魂，14:41 跟着做一双鞋，19:14 在国服市集筛选移速至少 15% 的鞋，20:43 跟着开图。",
+      "author": "培然同学",
+      "publishedAt": "2026-12-29T01:00:00.000Z",
+      "href": "https://www.bilibili.com/video/av117853181254637",
+      "cover": "https://i0.hdslb.com/bfs/archive/fb205b61232f4b50464c43fb8fab91609a375b9b.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
     {
       "id": "bilibili-BV1FW2czzEZB",
       "platform": "bilibili",
@@ -58,32 +84,6 @@
       "publishedAt": "2026-12-28T05:40:19.000Z",
       "href": "https://www.bilibili.com/video/av117862324772654",
       "cover": "https://i1.hdslb.com/bfs/archive/39651da2676053ce343a1b264c0a5e2cc6b183d0.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1uK2WzJE5M",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "【 流放之路2 ，1.0正式版】超细节新手向-boss一击必杀，群怪冰封，14级启动的冰射游侠剧情 开荒 全流程",
-      "summary": "冰霜射击+狙击的组合一直是开荒强力流派，而版本更新后冰射变成14级即可启动，大大降低了开荒难度",
-      "author": "飞花满天",
-      "publishedAt": "2026-12-28T05:05:55.000Z",
-      "href": "https://www.bilibili.com/video/av117862156994731",
-      "cover": "https://i1.hdslb.com/bfs/archive/c2e437400e793929880f347e0072856263270825.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1mk2JzMEkA",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "【 流放之路2 】新手 开荒 怎么玩？五分钟让你懂！",
-      "summary": "https://www.youtube.com/watch?v=IreanelSECw 从开荒到毕业一条龙！全流派打造！皮肤！随时安排！效率直接拉满！",
-      "author": "超新星暗黑四",
-      "publishedAt": "2026-12-27T19:06:14.000Z",
-      "href": "https://www.bilibili.com/video/av117859824963438",
-      "cover": "https://i1.hdslb.com/bfs/archive/39d199a223626eca699ed3badc6a2ffdde02c0a6.jpg",
       "query": "流放之路2 开荒",
       "source": "B 站公开搜索"
     }
