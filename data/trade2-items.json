@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:21:34.667Z",
+  "updatedAt": "2026-12-29T20:07:45.019Z",
   "source": "https://www.pathofexile.com/api/trade2/data/items",
   "result": [
     {
@@ -10472,6 +10472,9 @@
           "type": "Greater Charging Rune"
         },
         {
+          "type": "Lesser Charging Rune"
+        },
+        {
           "type": "Charging Rune"
         },
         {
@@ -16559,14 +16562,6 @@
           }
         },
         {
-          "type": "Corroded Longsword",
-          "text": "INCOMPLETE Corroded Longsword",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
           "type": "Splintered Flail",
           "text": "INCOMPLETE Splintered Flail",
           "name": "INCOMPLETE",
@@ -16591,6 +16586,14 @@
           }
         },
         {
+          "type": "Corroded Longsword",
+          "text": "INCOMPLETE Corroded Longsword",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Splitting Greataxe",
           "text": "INCOMPLETE Splitting Greataxe",
           "name": "INCOMPLETE",
@@ -16601,6 +16604,14 @@
         {
           "type": "Ritual Sword",
           "text": "INCOMPLETE Ritual Sword",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Arched Greataxe",
+          "text": "INCOMPLETE Arched Greataxe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16633,14 +16644,6 @@
         {
           "type": "Bastard Sword",
           "text": "INCOMPLETE Bastard Sword",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Arched Greataxe",
-          "text": "INCOMPLETE Arched Greataxe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
