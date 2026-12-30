@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:07:45.019Z",
+  "updatedAt": "2026-12-30T06:46:44.718Z",
   "source": "https://www.pathofexile.com/api/trade2/data/items",
   "result": [
     {
@@ -16546,6 +16546,14 @@
           }
         },
         {
+          "type": "Chain Flail",
+          "text": "INCOMPLETE Chain Flail",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
           "type": "Light Halberd",
           "text": "INCOMPLETE Light Halberd",
           "name": "INCOMPLETE",
@@ -16564,14 +16572,6 @@
         {
           "type": "Splintered Flail",
           "text": "INCOMPLETE Splintered Flail",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
-          "type": "Chain Flail",
-          "text": "INCOMPLETE Chain Flail",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -17036,16 +17036,16 @@
           }
         },
         {
-          "type": "Runic Fork",
-          "text": "Runeseeker's Call Runic Fork",
+          "type": "Runemastered Runic Fork",
+          "text": "Runeseeker's Call Runemastered Runic Fork",
           "name": "Runeseeker's Call",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runemastered Runic Fork",
-          "text": "Runeseeker's Call Runemastered Runic Fork",
+          "type": "Runic Fork",
+          "text": "Runeseeker's Call Runic Fork",
           "name": "Runeseeker's Call",
           "flags": {
             "unique": true
