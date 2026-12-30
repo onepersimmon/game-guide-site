@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T06:46:44.718Z",
+  "updatedAt": "2026-12-30T23:47:52.733Z",
   "source": "https://www.pathofexile.com/api/trade2/data/items",
   "result": [
     {
@@ -16538,16 +16538,16 @@
           }
         },
         {
-          "type": "Skinning Knife",
-          "text": "INCOMPLETE Skinning Knife",
+          "type": "Chain Flail",
+          "text": "INCOMPLETE Chain Flail",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Chain Flail",
-          "text": "INCOMPLETE Chain Flail",
+          "type": "Skinning Knife",
+          "text": "INCOMPLETE Skinning Knife",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
@@ -16586,14 +16586,6 @@
           }
         },
         {
-          "type": "Corroded Longsword",
-          "text": "INCOMPLETE Corroded Longsword",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
           "type": "Splitting Greataxe",
           "text": "INCOMPLETE Splitting Greataxe",
           "name": "INCOMPLETE",
@@ -16602,16 +16594,24 @@
           }
         },
         {
-          "type": "Ritual Sword",
-          "text": "INCOMPLETE Ritual Sword",
+          "type": "Arched Greataxe",
+          "text": "INCOMPLETE Arched Greataxe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Arched Greataxe",
-          "text": "INCOMPLETE Arched Greataxe",
+          "type": "Corroded Longsword",
+          "text": "INCOMPLETE Corroded Longsword",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Ritual Sword",
+          "text": "INCOMPLETE Ritual Sword",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
