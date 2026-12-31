@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:47:56.953Z",
+  "updatedAt": "2026-12-31T06:45:49.480Z",
   "source": {
     "name": "B 站公开搜索",
     "queries": [
@@ -9,6 +9,19 @@
     "bilibiliSearchUrl": "https://search.bilibili.com/all?keyword=POE2%20%E5%BC%80%E8%8D%92"
   },
   "items": [
+    {
+      "id": "bilibili-BV1iN2EzyEkM",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "《 流放之路2 》获 PC Gamer 95 分！玩了 900 多小时，他为什么还想重跑战役？",
+      "summary": "跑到首领面前要 3 分钟，打倒它只要 4 秒。这是一位玩家聊起练小号时举的例子。装备越好，路就显得越长。 可给《流放之路2》打出 95 分的评测作者，光在抢先体验期间就玩了 900 多个小时。他把对话都跳了，偏偏舍不得跳过战役。 第一幕的狼伯爵念完诗就会扑过来，这招你早就见过了。可这一路你绕过了大半的怪，身上穿的全是刚捡的装备。万一没躲开，还扛得住吗？ 这期从狼伯爵讲到异界的远征和祭祀，看看换一把武器、少打几群怪，怎么就让一条跑熟了的路重新有了悬念。 片中实战为外服画面。国服玩法和调整依据截至 2",
+      "author": "培然同学",
+      "publishedAt": "2026-12-31T01:00:00.000Z",
+      "href": "https://www.bilibili.com/video/av117858734446109",
+      "cover": "https://i2.hdslb.com/bfs/archive/bdd3577d0a656abc1117adac2546c9b31791e2b9.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
     {
       "id": "bilibili-BV19ZU2zfEqm",
       "platform": "bilibili",
@@ -62,28 +75,15 @@
       "source": "B 站公开搜索"
     },
     {
-      "id": "bilibili-BV1oy2rzjEr9",
+      "id": "bilibili-BV1mT2yzuESb",
       "platform": "bilibili",
       "platformLabel": "B 站",
-      "title": "【 流放之路2 ，1.0正式版】超细节新手向-剑圣泰坦（战士）攻防超高轻松逛街，剧情 开荒 全流程",
-      "summary": "之前就说过，小点战神的泰坦用决斗者的剑伤害更高，强烈推荐",
-      "author": "飞花满天",
-      "publishedAt": "2026-12-30T08:26:47.000Z",
-      "href": "https://www.bilibili.com/video/av117874270209963",
-      "cover": "https://i0.hdslb.com/bfs/archive/ea1b013fef41e22fe334883b37e4a347fbf2c016.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV11g2kzbEkk",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "【 流放2 】Lyrthos：近乎+263%等效移速的尔奇的巨灵之锤自动轰炸构筑 - 流放之路2 构筑--中配",
-      "summary": "原视频：https://www.youtube.com/watch?v=BW3uIigwJsc 原上传时间：2026/12/30 03:19 这是我在1.0版本中用来拿下游戏里最多城堡的构筑。联盟开服一周我就有了10座城堡，而第二名只有5座。 我从联盟第一天起就在用这套构筑的变体，让我能极快地清理增益拉满的地图，早早招募大量部队去抢占城堡。 带上腐化的稳步法印+翻滚符文+飞行法令，只要我一直在翻滚（我确实一直在翻），速度基本就是1.74倍加成；而仪式通道生效时我还能获得+109%移速，所以等效就是+",
-      "author": "刷子成精了",
-      "publishedAt": "2026-12-30T06:53:18.000Z",
-      "href": "https://www.bilibili.com/video/av117873917892440",
-      "cover": "https://i0.hdslb.com/bfs/archive/a93563808d7fee47bf177dab04d15f09479ca794.jpg",
+      "title": "流放之路2 国服怎么玩 下载 开荒 与交易避坑指南",
+      "summary": "流放之路2国服怎么玩 下载开荒与交易避坑指南",
+      "author": "CS2学长哦",
+      "publishedAt": "2026-12-30T10:32:44.000Z",
+      "href": "https://www.bilibili.com/video/av117874790303415",
+      "cover": "https://i0.hdslb.com/bfs/archive/3dccf2294b263aa25d76d4f24edc2218bc333743.jpg",
       "query": "流放之路2 开荒",
       "source": "B 站公开搜索"
     }
