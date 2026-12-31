@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:45:49.480Z",
+  "updatedAt": "2026-12-31T19:58:09.731Z",
   "source": {
     "name": "B 站公开搜索",
     "queries": [
@@ -9,6 +9,19 @@
     "bilibiliSearchUrl": "https://search.bilibili.com/all?keyword=POE2%20%E5%BC%80%E8%8D%92"
   },
   "items": [
+    {
+      "id": "bilibili-BV19ZU2zfECz",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "《 流放之路 ：降临》第四章 BOSS 塔瓦凯全机制｜尖刺环、神赐与三形态走位",
+      "summary": "第四章「部族之心」卡在塔瓦凯？从酋长的图克哈玛重砸讲起，接着看沉沦者的尖刺环，最后拆解巨型形态的红刺与神赐叠加。用慢打实录和四组战术图看清起手、危险区和撤离路线。你最难躲的是哪一招？ #流放之路降临 #流放之路2 #塔瓦凯 #首领机制教学",
+      "author": "顽家萝卜毛",
+      "publishedAt": "2026-12-31T15:00:00.000Z",
+      "href": "https://www.bilibili.com/video/av117833082084249",
+      "cover": "https://i2.hdslb.com/bfs/archive/c19bc27d5f48ab9266340a6da241e3c64cb827aa.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
     {
       "id": "bilibili-BV1iN2EzyEkM",
       "platform": "bilibili",
@@ -71,19 +84,6 @@
       "publishedAt": "2026-12-30T12:17:24.000Z",
       "href": "https://www.bilibili.com/video/av117875176114507",
       "cover": "https://i0.hdslb.com/bfs/archive/057e4a70c02af52b327a5cfd85a52d7176bb9828.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1mT2yzuESb",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "流放之路2 国服怎么玩 下载 开荒 与交易避坑指南",
-      "summary": "流放之路2国服怎么玩 下载开荒与交易避坑指南",
-      "author": "CS2学长哦",
-      "publishedAt": "2026-12-30T10:32:44.000Z",
-      "href": "https://www.bilibili.com/video/av117874790303415",
-      "cover": "https://i0.hdslb.com/bfs/archive/3dccf2294b263aa25d76d4f24edc2218bc333743.jpg",
       "query": "流放之路2 开荒",
       "source": "B 站公开搜索"
     }
