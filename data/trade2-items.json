@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:58:05.675Z",
+  "updatedAt": "2027-01-01T07:11:46.615Z",
   "source": "https://www.pathofexile.com/api/trade2/data/items",
   "result": [
     {
@@ -16041,16 +16041,16 @@
           }
         },
         {
-          "type": "Runeforged Studded Greatclub",
-          "text": "Brain Rattler Runeforged Studded Greatclub",
+          "type": "Runemastered Studded Greatclub",
+          "text": "Brain Rattler Runemastered Studded Greatclub",
           "name": "Brain Rattler",
           "flags": {
             "unique": true
           }
         },
         {
-          "type": "Runemastered Studded Greatclub",
-          "text": "Brain Rattler Runemastered Studded Greatclub",
+          "type": "Runeforged Studded Greatclub",
+          "text": "Brain Rattler Runeforged Studded Greatclub",
           "name": "Brain Rattler",
           "flags": {
             "unique": true
@@ -16554,14 +16554,6 @@
           }
         },
         {
-          "type": "Bearded Axe",
-          "text": "INCOMPLETE Bearded Axe",
-          "name": "INCOMPLETE",
-          "flags": {
-            "unique": true
-          }
-        },
-        {
           "type": "Splintered Flail",
           "text": "INCOMPLETE Splintered Flail",
           "name": "INCOMPLETE",
@@ -16572,6 +16564,14 @@
         {
           "type": "Splitting Greataxe",
           "text": "INCOMPLETE Splitting Greataxe",
+          "name": "INCOMPLETE",
+          "flags": {
+            "unique": true
+          }
+        },
+        {
+          "type": "Bearded Axe",
+          "text": "INCOMPLETE Bearded Axe",
           "name": "INCOMPLETE",
           "flags": {
             "unique": true
