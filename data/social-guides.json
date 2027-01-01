@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:11:51.578Z",
+  "updatedAt": "2027-01-01T20:00:13.659Z",
   "source": {
     "name": "B 站公开搜索",
     "queries": [
@@ -10,89 +10,83 @@
   },
   "items": [
     {
-      "id": "bilibili-BV19ZU2zfECz",
+      "id": "bilibili-BV1ii2vztEJ4",
       "platform": "bilibili",
       "platformLabel": "B 站",
-      "title": "《 流放之路 ：降临》第四章 BOSS 塔瓦凯全机制｜尖刺环、神赐与三形态走位",
-      "summary": "第四章「部族之心」卡在塔瓦凯？从酋长的图克哈玛重砸讲起，接着看沉沦者的尖刺环，最后拆解巨型形态的红刺与神赐叠加。用慢打实录和四组战术图看清起手、危险区和撤离路线。你最难躲的是哪一招？ #流放之路降临 #流放之路2 #塔瓦凯 #首领机制教学",
+      "title": "POE2 剔骨万兵之主 ！从 开荒 到终局的完整攻略",
+      "summary": "暗黑核：https://www.d2core.com/poe2/planner?bd=26LV PoE2 Ninja：https://poe.ninja/poe2/profile/RHeige-3815/conquerorsofwraeclast/character/RHeigeMasterAtArms",
+      "author": "叫我RHeige",
+      "publishedAt": "2027-01-01T13:51:04.000Z",
+      "href": "https://www.bilibili.com/video/av117886886615527",
+      "cover": "https://i0.hdslb.com/bfs/archive/48a442cac3f7f74f180192277ce7cbe7be30f669.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV1Eg2izNEUL",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "【 流放之路2 】冰裂掌全屏爆炸！骑士侍从大哥带我飞，保姆级BD文档直接拿，附带市集链接",
+      "summary": "【流放之路2】骑士侍从冰裂掌，全屏爆炸，大哥带我飞！ 你只负责逛街，输出全交给侍从大哥——冰裂掌一巴掌下去满屏冰爆，清图爽到飞起。造价 50~60D 起手，约 100D 就能玩得很舒服，新手也能直接抄作业。 ━━ 保姆级 BD 文档（直接拿） ━━ 👉 https://4mpjptr214bbf.doubao.link/app/app_17meb0tqkve （手机、电脑都能看，支持 国服简体 / 国际服繁體 一键切换，照抄就行） ━━ 搜索关键词 ━━ 流放之路2冰裂掌 流放之路2骑士 流放之路2",
+      "author": "放学别走ha",
+      "publishedAt": "2027-01-01T10:47:22.000Z",
+      "href": "https://www.bilibili.com/video/av117886181967646",
+      "cover": "https://i2.hdslb.com/bfs/archive/78cd52c0b6dd5da832aa04a59b6fccbd4364578e.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV1422hzNE1e",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "【 流放之路2 】雷霆大跳全职业小号 开荒 ！一个键打穿剧情，跳两下就空蓝怎么办？",
+      "summary": "别人教你雷霆大跳，讲完伤害就收工。萝卜今天把蓝条也给你看明白！ 我备好装备、跑熟路线，练小号三四个小时出剧情，一路没卡过伤害。全职业都能用这套装备和技能，天赋从你自己职业的起点就近拿攻速和范围。 00:00 一个输出键，怎么跳两下就没蓝？ 00:22 1级穿什么，5级怎么边走边清怪 00:55 不同职业的天赋怎么走 01:02 28级换鞋，学跃击，双持单手锤 01:20 挑武器和重铸加二锤 01:45 跃击和雷霆冲击分两排抄 01:59 刚转型，没怪的时候别空跳 02:07 40级买包围头，认准减少四",
       "author": "顽家萝卜毛",
-      "publishedAt": "2026-12-31T15:00:00.000Z",
-      "href": "https://www.bilibili.com/video/av117833082084249",
-      "cover": "https://i2.hdslb.com/bfs/archive/c19bc27d5f48ab9266340a6da241e3c64cb827aa.jpg",
+      "publishedAt": "2027-01-01T04:52:13.000Z",
+      "href": "https://www.bilibili.com/video/av117884772687234",
+      "cover": "https://i1.hdslb.com/bfs/archive/8329fd24a794bda32c4bac4358f948cc47abeddd.jpg",
       "query": "流放之路2 开荒",
       "source": "B 站公开搜索"
     },
     {
-      "id": "bilibili-BV1iN2EzyEkM",
+      "id": "bilibili-BV1Sc2YzCEnb",
       "platform": "bilibili",
       "platformLabel": "B 站",
-      "title": "《 流放之路2 》获 PC Gamer 95 分！玩了 900 多小时，他为什么还想重跑战役？",
-      "summary": "跑到首领面前要 3 分钟，打倒它只要 4 秒。这是一位玩家聊起练小号时举的例子。装备越好，路就显得越长。 可给《流放之路2》打出 95 分的评测作者，光在抢先体验期间就玩了 900 多个小时。他把对话都跳了，偏偏舍不得跳过战役。 第一幕的狼伯爵念完诗就会扑过来，这招你早就见过了。可这一路你绕过了大半的怪，身上穿的全是刚捡的装备。万一没躲开，还扛得住吗？ 这期从狼伯爵讲到异界的远征和祭祀，看看换一把武器、少打几群怪，怎么就让一条跑熟了的路重新有了悬念。 片中实战为外服画面。国服玩法和调整依据截至 2",
-      "author": "培然同学",
-      "publishedAt": "2026-12-31T01:00:00.000Z",
-      "href": "https://www.bilibili.com/video/av117858734446109",
-      "cover": "https://i2.hdslb.com/bfs/archive/bdd3577d0a656abc1117adac2546c9b31791e2b9.jpg",
+      "title": "[双语] 流放之路2 最热门八套流派排名 人气第一竟没进前三 新手抄错多花4000神圣",
+      "summary": "原视频：Don&#x27;t Copy the Wrong Build in PoE 2 1.0: The Most Played Builds of Week 3, Ranked for New Players 原作者：Divine Exile 发布日期：2026-12-30 视频链接：https://www.youtube.com/watch?v=nFKY1X4u9EM 简介：第三周最多人玩的八套流派，按纯新手视角排了个序——人气最高的剔骨武器大师连前三都没进，而真正适合首号的几乎不花钱。每套只回答三个问题：",
+      "author": "海外游戏汇",
+      "publishedAt": "2027-01-01T01:40:49.000Z",
+      "href": "https://www.bilibili.com/video/av117884017708447",
+      "cover": "https://i0.hdslb.com/bfs/archive/f7a9d75871a7241fa1837c01e8366521814a23b0.jpg",
       "query": "流放之路2 开荒",
       "source": "B 站公开搜索"
     },
     {
-      "id": "bilibili-BV19ZU2zfEqm",
+      "id": "bilibili-BV1or28zUEUp",
       "platform": "bilibili",
       "platformLabel": "B 站",
-      "title": "流放之路 降临第三章BOSS多里亚尼全机制｜炮塔与机甲走位",
-      "summary": "暗胧殿堂的多里亚尼怎么打？用慢打实录拆解人形火电招式与二阶段机甲机制，配合 Q 版走位示意讲清闪电炮塔、双爪爆发、磁力重砸和激光风暴。伤害数值和冷却以编年史 45 级剧情条目为准。 #流放之路降临 #流放之路2 #多里亚尼 #BOSS机制 #新手攻略",
-      "author": "顽家萝卜毛",
-      "publishedAt": "2026-12-30T15:00:00.000Z",
-      "href": "https://www.bilibili.com/video/av117833082083637",
-      "cover": "https://i2.hdslb.com/bfs/archive/4b0ee8d3daac82429a11cedaa950d72240afbc7d.jpg",
+      "title": "【 流放之路2 ，1.0正式版】超高精魂，召唤逛街-德鲁伊法术转召唤，轻松剧情 开荒 全流程演示",
+      "summary": "开局瘟疫+开掘，拿到3级宝石学灵魂吸取，14级双五级宝石到手转风暴漩涡+余烬齐射，打到第三章，过去的奥扎尔抓到瓦尔军卫，去做混沌试炼抓电球狂热者，转召唤，此时是骷髅弓箭手+瓦尔军卫，拿到五级辅助技能石，学习穿透3，就可以转狂热者一路杀穿。最终boss巨兽第一形态狂热者不好打，建议换其他召唤物，其他boss都是秒杀",
+      "author": "飞花满天",
+      "publishedAt": "2027-01-01T00:28:01.000Z",
+      "href": "https://www.bilibili.com/video/av117883665387115",
+      "cover": "https://i1.hdslb.com/bfs/archive/22c363f542c33e5b90df17ff779288201cc9b443.jpg",
       "query": "流放之路2 开荒",
       "source": "B 站公开搜索"
     },
     {
-      "id": "bilibili-BV18M22zjEda",
+      "id": "bilibili-BV14624zXEnY",
       "platform": "bilibili",
       "platformLabel": "B 站",
-      "title": "流放之路2 -决斗者裂地斩独狼 开荒",
+      "title": "流放 POE2 新手萌新入坑选择什么职业+ 开荒 路线+游戏攻略简介",
       "summary": "",
-      "author": "_0079_",
-      "publishedAt": "2026-12-30T13:15:56.000Z",
-      "href": "https://www.bilibili.com/video/av117875410999060",
-      "cover": "https://i1.hdslb.com/bfs/archive/ca3ebc0ef4ec3c43558fbd104866cef7d3985ffe.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1G72CzCEEa",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "【中配】 流放2 该捡哪些物品?1.0版本指南【MisoxShiru】",
-      "summary": "-",
-      "author": "小桑没睡醒",
-      "publishedAt": "2026-12-30T12:52:40.000Z",
-      "href": "https://www.bilibili.com/video/av117875327180248",
-      "cover": "https://i0.hdslb.com/bfs/archive/6d0efa0d2941ff4e6815975cd3055ea8933af279.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1dT2CzJEfz",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "流放之路2 1.0从零开始 开荒",
-      "summary": "",
-      "author": "柳州Boy",
-      "publishedAt": "2026-12-30T12:17:24.000Z",
-      "href": "https://www.bilibili.com/video/av117875176114507",
-      "cover": "https://i0.hdslb.com/bfs/archive/057e4a70c02af52b327a5cfd85a52d7176bb9828.jpg",
-      "query": "流放之路2 开荒",
+      "author": "Mynameis云飞",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "href": "https://www.bilibili.com/video/av117881014589155",
+      "cover": "https://i0.hdslb.com/bfs/archive/2cbdf5a2b1492f04389e4f024150cfe431d4246b.jpg",
+      "query": "POE2 开荒",
       "source": "B 站公开搜索"
     }
   ],
-  "errors": [
-    {
-      "platform": "bilibili",
-      "message": "412 Precondition Failed",
-      "at": "2027-01-01T07:11:51.577Z"
-    }
-  ]
+  "errors": []
 }
