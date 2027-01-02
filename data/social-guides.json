@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T20:00:13.659Z",
+  "updatedAt": "2027-01-02T06:42:58.261Z",
   "source": {
     "name": "B 站公开搜索",
     "queries": [
@@ -9,6 +9,19 @@
     "bilibiliSearchUrl": "https://search.bilibili.com/all?keyword=POE2%20%E5%BC%80%E8%8D%92"
   },
   "items": [
+    {
+      "id": "bilibili-BV1rnmTzZEvq",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "【 流放2 】牢战の圣手杯奇妙冒险",
+      "summary": "剧情/升级/升华/金币有需求的看这里： 网页端搜索：仓鼠练练 官网：https://www.cangshulianlian.com?activityCode=VEZGC3FY5XT5 开黑就来仓鼠练练~ 价格透明 不怕对比 超多车头在线语音房实时发车 平台担保交易，跑单、出问题平台处理 新用户注册首页领优惠券免费坐升华/金币车 元旦更有超多用户福利~",
+      "author": "烩炒稻草人",
+      "publishedAt": "2027-01-02T04:41:07.000Z",
+      "href": "https://www.bilibili.com/video/av117890325940099",
+      "cover": "https://i0.hdslb.com/bfs/archive/2b33856f2e3ebbe864caff6ab7ba43c01f587fca.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
     {
       "id": "bilibili-BV1ii2vztEJ4",
       "platform": "bilibili",
@@ -72,19 +85,6 @@
       "href": "https://www.bilibili.com/video/av117883665387115",
       "cover": "https://i1.hdslb.com/bfs/archive/22c363f542c33e5b90df17ff779288201cc9b443.jpg",
       "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV14624zXEnY",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "流放 POE2 新手萌新入坑选择什么职业+ 开荒 路线+游戏攻略简介",
-      "summary": "",
-      "author": "Mynameis云飞",
-      "publishedAt": "2027-01-01T00:00:00.000Z",
-      "href": "https://www.bilibili.com/video/av117881014589155",
-      "cover": "https://i0.hdslb.com/bfs/archive/2cbdf5a2b1492f04389e4f024150cfe431d4246b.jpg",
-      "query": "POE2 开荒",
       "source": "B 站公开搜索"
     }
   ],
