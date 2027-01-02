@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:42:58.261Z",
+  "updatedAt": "2027-01-02T18:32:24.118Z",
   "source": {
     "name": "B 站公开搜索",
     "queries": [
@@ -9,6 +9,32 @@
     "bilibiliSearchUrl": "https://search.bilibili.com/all?keyword=POE2%20%E5%BC%80%E8%8D%92"
   },
   "items": [
+    {
+      "id": "bilibili-BV1H9mGzrEHs",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "【 流放之路2 獨狼】跟著Gemini 一起玩 召喚女巫從零 開荒",
+      "summary": "滿好玩的耶 就是沒什麼想法 好不容易能搞貓騎龍了",
+      "author": "薪水水水水",
+      "publishedAt": "2027-01-02T15:07:26.000Z",
+      "href": "https://www.bilibili.com/video/av117892859369109",
+      "cover": "https://i0.hdslb.com/bfs/archive/cc79ee1b953ec92fb0ada191268d1751e0d1b276.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
+    {
+      "id": "bilibili-BV1dfmgzbEX9",
+      "platform": "bilibili",
+      "platformLabel": "B 站",
+      "title": "【 流放之路2 】超细节新手向-剑圣转旋风，武僧超强轮椅级剧情 开荒 全流程",
+      "summary": "31级之前用浴血之刃+充能斩，31级拿到冰簇箭转旋风即可全程爽刷。武器套装设置方法（重点）：套装一：伤害，旋风，冰簇箭（重点，否则不生效）都要放套装一，攻击伤害的天赋也放套装一（分支天赋，过路天赋不点）。套装二：攻速，回旋斩，雷霆跳跃放套装二，武器套装二点攻速相关天赋。光环类双套装同时生效即可。技能连接：回旋斩+疾速攻击+盛怒+增大范围，旋风：元素武装+冰冷协调（后面转元素穿透）+齐射+投射物加速，其他技能随意：弹幕，冰簇箭，战旗，雷霆跳跃，战斗狂怒，寒霜暴。技能运行逻辑：回旋斩3次，释放旋风。冰簇箭持续",
+      "author": "飞花满天",
+      "publishedAt": "2027-01-02T12:20:06.000Z",
+      "href": "https://www.bilibili.com/video/av117892171432913",
+      "cover": "https://i2.hdslb.com/bfs/archive/c9e09e2bcb9549d8ba932cf742b7395f065271b5.jpg",
+      "query": "流放之路2 开荒",
+      "source": "B 站公开搜索"
+    },
     {
       "id": "bilibili-BV1rnmTzZEvq",
       "platform": "bilibili",
@@ -58,32 +84,6 @@
       "publishedAt": "2027-01-01T04:52:13.000Z",
       "href": "https://www.bilibili.com/video/av117884772687234",
       "cover": "https://i1.hdslb.com/bfs/archive/8329fd24a794bda32c4bac4358f948cc47abeddd.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1Sc2YzCEnb",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "[双语] 流放之路2 最热门八套流派排名 人气第一竟没进前三 新手抄错多花4000神圣",
-      "summary": "原视频：Don&#x27;t Copy the Wrong Build in PoE 2 1.0: The Most Played Builds of Week 3, Ranked for New Players 原作者：Divine Exile 发布日期：2026-12-30 视频链接：https://www.youtube.com/watch?v=nFKY1X4u9EM 简介：第三周最多人玩的八套流派，按纯新手视角排了个序——人气最高的剔骨武器大师连前三都没进，而真正适合首号的几乎不花钱。每套只回答三个问题：",
-      "author": "海外游戏汇",
-      "publishedAt": "2027-01-01T01:40:49.000Z",
-      "href": "https://www.bilibili.com/video/av117884017708447",
-      "cover": "https://i0.hdslb.com/bfs/archive/f7a9d75871a7241fa1837c01e8366521814a23b0.jpg",
-      "query": "流放之路2 开荒",
-      "source": "B 站公开搜索"
-    },
-    {
-      "id": "bilibili-BV1or28zUEUp",
-      "platform": "bilibili",
-      "platformLabel": "B 站",
-      "title": "【 流放之路2 ，1.0正式版】超高精魂，召唤逛街-德鲁伊法术转召唤，轻松剧情 开荒 全流程演示",
-      "summary": "开局瘟疫+开掘，拿到3级宝石学灵魂吸取，14级双五级宝石到手转风暴漩涡+余烬齐射，打到第三章，过去的奥扎尔抓到瓦尔军卫，去做混沌试炼抓电球狂热者，转召唤，此时是骷髅弓箭手+瓦尔军卫，拿到五级辅助技能石，学习穿透3，就可以转狂热者一路杀穿。最终boss巨兽第一形态狂热者不好打，建议换其他召唤物，其他boss都是秒杀",
-      "author": "飞花满天",
-      "publishedAt": "2027-01-01T00:28:01.000Z",
-      "href": "https://www.bilibili.com/video/av117883665387115",
-      "cover": "https://i1.hdslb.com/bfs/archive/22c363f542c33e5b90df17ff779288201cc9b443.jpg",
       "query": "流放之路2 开荒",
       "source": "B 站公开搜索"
     }
